@@ -1,0 +1,1675 @@
+<!DOCTYPE html>
+<html lang="pl" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rynek pracy w Polsce — dane, zawody, wsparcie | Damian Kita</title>
+<meta name="description" content="Analityczny przegląd polskiego rynku pracy: bezrobocie, demografia, zawody deficytowe, oferty pracy, formy wsparcia z urzędów pracy, PFRON, KFS i OHP oraz praktyczne poradniki: CV, list motywacyjny, portfolio.">
+<meta name="author" content="Damian Kita">
+<meta name="theme-color" content="#f4f0e6">
+<meta property="og:title" content="Rynek pracy w Polsce, bez uproszczeń">
+<meta property="og:description" content="Dane GUS, Barometr zawodów, kwoty wsparcia i poradniki w jednym miejscu.">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%2316140f'/%3E%3Crect x='7' y='17' width='4' height='8' fill='%23e2693b'/%3E%3Crect x='14' y='12' width='4' height='13' fill='%23f4f0e6'/%3E%3Crect x='21' y='7' width='4' height='18' fill='%23e2693b'/%3E%3C/svg%3E">
+</head>
+<body>
+<a class="skip" href="#main">Przejdź do treści</a>
+
+<header class="site-header" id="top">
+  <div class="header-inner">
+    <a class="brand" href="#top" aria-label="Rynek pracy PL — strona główna">
+      <svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true" focusable="false">
+        <rect x="1" y="1" width="30" height="30" fill="none" stroke="currentColor" stroke-width="2"/>
+        <rect x="7" y="17" width="4" height="8" fill="currentColor"/>
+        <rect x="14" y="12" width="4" height="13" fill="currentColor" opacity=".55"/>
+        <rect x="21" y="7" width="4" height="18" fill="currentColor"/>
+      </svg>
+      <span class="brand-text"><strong>Rynek pracy</strong><span>PL / raport 2026</span></span>
+    </a>
+
+    <nav class="main-nav" aria-label="Nawigacja główna">
+      <a href="#rynek">Rynek</a>
+      <a href="#ludzie">Ludzie</a>
+      <a href="#zawody">Zawody</a>
+      <a href="#wsparcie">Wsparcie</a>
+      <a href="#poradnik">Poradnik</a>
+      <a href="#scenariusze">Scenariusze</a>
+    </nav>
+
+    <div class="header-actions">
+      <button class="theme-toggle" id="themeToggle" type="button" aria-label="Włącz tryb ciemny" aria-pressed="false">
+        <svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M19.1 4.9l-1.4 1.4M6.3 17.7l-1.4 1.4"/></svg>
+        <svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5Z"/></svg>
+      </button>
+      <button class="menu-toggle" id="menuToggle" type="button" aria-label="Otwórz menu" aria-expanded="false" aria-controls="mobileNav">
+        <span></span><span></span>
+      </button>
+    </div>
+  </div>
+
+  <nav class="mobile-nav" id="mobileNav" aria-label="Nawigacja mobilna" hidden>
+    <a href="#rynek">01 — Rynek pracy</a>
+    <a href="#ludzie">02 — Ludzie i demografia</a>
+    <a href="#zawody">03 — Zawody i oferty</a>
+    <a href="#wsparcie">04 — Wsparcie państwa</a>
+    <a href="#poradnik">05 — Poradnik</a>
+    <a href="#scenariusze">06 — Scenariusze</a>
+    <a href="#metodologia">07 — Metodologia i źródła</a>
+  </nav>
+</header>
+
+<div class="progress" aria-hidden="true"><span id="progressBar"></span></div>
+
+<main id="main">
+
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="hero-grid">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="dot"></span>Raport o rynku pracy · grudzień 2026</p>
+        <h1 id="heroTitle">Rynek pracy w&nbsp;Polsce, <em>bez uproszczeń.</em></h1>
+        <p class="hero-lead">Najnowsze dane GUS, prognoza zapotrzebowania na zawody i&nbsp;realne formy wsparcia — zebrane w&nbsp;jednym miejscu i&nbsp;pokazane tak, żeby dało się z&nbsp;nich korzystać.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#rynek">Zobacz dane <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+          <a class="btn btn-ghost" href="#wsparcie">Znajdź wsparcie</a>
+        </div>
+        <p class="hero-note">Dane za październik 2026 (GUS) i III kwartał 2026 (BAEL). Publikacja: 8 grudnia 2026. Wszystkie liczby mają źródło w sekcji <a href="#metodologia">Metodologia</a>.</p>
+      </div>
+
+      <aside class="hero-panel" aria-label="Najważniejsze liczby">
+        <div class="panel-head">
+          <span class="mono">W skrócie</span>
+          <span class="mono panel-date">31.10.2026</span>
+        </div>
+        <div class="panel-stat">
+          <span class="panel-value">5,8<span class="unit">%</span></span>
+          <span class="panel-label">stopa bezrobocia rejestrowanego<br><span class="muted">+0,2 p.p. rok do roku</span></span>
+        </div>
+        <div class="panel-stat">
+          <span class="panel-value">905,3<span class="unit">tys.</span></span>
+          <span class="panel-label">osób bezrobotnych w urzędach pracy<br><span class="muted">+4,4% rok do roku</span></span>
+        </div>
+        <div class="panel-stat">
+          <span class="panel-value">18,6</span>
+          <span class="panel-label">bezrobotnych na jedną ofertę pracy<br><span class="muted">rok wcześniej: 22,4</span></span>
+        </div>
+        <div class="panel-stat">
+          <span class="panel-value">17</span>
+          <span class="panel-label">zawodów deficytowych w kraju<br><span class="muted">Barometr zawodów 2026</span></span>
+        </div>
+        <p class="panel-foot">Źródła: GUS, MRPiPS, Barometr zawodów. Szczegóły i linki w <a href="#metodologia">metodologii</a>.</p>
+      </aside>
+    </div>
+
+    <div class="kpi-strip" aria-label="Wskaźniki kluczowe">
+      <article class="kpi">
+        <span class="kpi-label">Bezrobocie rejestrowane</span>
+        <span class="kpi-value">5,8%</span>
+        <span class="kpi-delta up">+0,2 p.p. r/r</span>
+        <span class="kpi-src">GUS, X 2026</span>
+      </article>
+      <article class="kpi">
+        <span class="kpi-label">Bezrobocie BAEL</span>
+        <span class="kpi-value">3,5%</span>
+        <span class="kpi-delta up">+0,4 p.p. r/r</span>
+        <span class="kpi-src">GUS, III kw. 2026</span>
+      </article>
+      <article class="kpi">
+        <span class="kpi-label">Przeciętne wynagrodzenie</span>
+        <span class="kpi-value">9 405,19 <small>zł</small></span>
+        <span class="kpi-delta up">+6,1% r/r</span>
+        <span class="kpi-src">GUS, sektor przedsiębiorstw</span>
+      </article>
+      <article class="kpi">
+        <span class="kpi-label">Płaca minimalna</span>
+        <span class="kpi-value">4 806 <small>zł</small></span>
+        <span class="kpi-delta neutral">31,40 zł/h</span>
+        <span class="kpi-src">MRPiPS, od 1.01.2026</span>
+      </article>
+      <article class="kpi">
+        <span class="kpi-label">Oferty pracy w urzędach</span>
+        <span class="kpi-value">48,6 <small>tys.</small></span>
+        <span class="kpi-delta neutral">18,6 osób na ofertę</span>
+        <span class="kpi-src">GUS, stan w X 2026</span>
+      </article>
+      <article class="kpi">
+        <span class="kpi-label">Mediana wynagrodzeń</span>
+        <span class="kpi-value">7 530,45 <small>zł</small></span>
+        <span class="kpi-delta neutral">brutto</span>
+        <span class="kpi-src">GUS, gospodarka narodowa</span>
+      </article>
+    </div>
+  </section>
+
+  <!-- NOTE -->
+  <section class="section section-compact" aria-label="Jak czytać dane">
+    <div class="explainer">
+      <div class="explainer-head">
+        <span class="section-num mono">00</span>
+        <h2>Dwie liczby, które opisują to samo zjawisko inaczej</h2>
+      </div>
+      <div class="explainer-grid">
+        <article>
+          <h3>Stopa rejestrowana — 5,8%</h3>
+          <p>Odsetek osób zarejestrowanych w powiatowych urzędach pracy. To dane administracyjne, aktualizowane co miesiąc, używane do podziału środków i oceny lokalnej sytuacji. W październiku 2026 r. <strong>87,9%</strong> zarejestrowanych nie miało prawa do zasiłku.</p>
+        </article>
+        <article>
+          <h3>Stopa BAEL — 3,5%</h3>
+          <p>Wynik reprezentacyjnego Badania Aktywności Ekonomicznej Ludności, zgodny z definicją Eurostatu. W III kw. 2026 r. bezrobotnych według BAEL było <strong>632 tys.</strong> — o 12,5% więcej niż rok wcześniej. To miara porównywalna między krajami.</p>
+        </article>
+        <article class="explainer-callout">
+          <h3>Dlaczego się różnią</h3>
+          <p>Rejestracja jest aktem administracyjnym i obejmuje też osoby, które nie spełniają wszystkich kryteriów BAEL. BAEL opiera się na badaniu ankietowym i kryteriach międzynarodowych. Do opisu lokalnego rynku używa się stopy rejestrowanej, do porównań międzynarodowych — BAEL.</p>
+          <p class="small">GUS zapowiedział rewizję miesięcznej stopy bezrobocia za grudzień 2025 i styczeń–listopad 2026 na styczeń 2027 r.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 01 RYNEK -->
+  <section class="section" id="rynek" aria-labelledby="rynekTitle">
+    <header class="section-head">
+      <span class="section-num mono">01</span>
+      <div>
+        <p class="section-kicker">Bezrobocie i podaż pracy</p>
+        <h2 id="rynekTitle">Rynek, który w 2026 r. lekko się ochłodził</h2>
+        <p class="section-lead">Stopa bezrobocia zatrzymała się na 5,8% i utrzymuje się tam czwarty miesiąc z rzędu. W ujęciu rocznym to wzrost, ale wciąż jeden z najniższych poziomów od początku transformacji. Za tą średnią kryje się jednak mapa o rozpiętości ponad 5 punktów procentowych.</p>
+      </div>
+    </header>
+
+    <div class="grid-2 grid-charts">
+      <article class="card chart-card">
+        <div class="card-head">
+          <div>
+            <h3>Bezrobocie rejestrowane, 2024–2026</h3>
+            <p class="card-sub">Stan na koniec miesiąca. Ostatni punkt: październik 2026.</p>
+          </div>
+          <div class="segmented" role="group" aria-label="Wybierz miarę">
+            <button type="button" class="is-active" data-metric="rate">Stopa</button>
+            <button type="button" data-metric="count">Liczba osób</button>
+          </div>
+        </div>
+        <div class="chart-wrap chart-wrap-lg"><canvas id="chartMonthly" aria-label="Wykres miesięcznej stopy bezrobocia rejestrowanego od stycznia 2024 do października 2026" role="img"></canvas></div>
+        <p class="chart-note">Szczyt w tej serii: luty 2026 — 6,1% i 954,9 tys. osób. <a href="https://ssgk.stat.gov.pl/Rynek_pracy.html" target="_blank" rel="noopener">GUS, Sytuacja społeczno-gospodarcza kraju</a></p>
+      </article>
+
+      <article class="card chart-card">
+        <div class="card-head">
+          <div>
+            <h3>Trzy dekady bezrobocia</h3>
+            <p class="card-sub">Wartość na grudzień; 2026 — październik.</p>
+          </div>
+        </div>
+        <div class="chart-wrap chart-wrap-lg"><canvas id="chartLong" aria-label="Wykres stopy bezrobocia rejestrowanego w Polsce w latach 1990–2026" role="img"></canvas></div>
+        <p class="chart-note">Po szczycie 20,0% w latach 2002–2003 stopa spadła do 4,9% w 2024 r. <a href="https://stat.gov.pl/obszary-tematyczne/rynek-pracy/bezrobocie-rejestrowane/stopa-bezrobocia-rejestrowanego-w-latach-1990-2026,4,1.html" target="_blank" rel="noopener">GUS, stopa bezrobocia 1990–2026</a></p>
+      </article>
+    </div>
+
+    <div class="grid-2 grid-aside">
+      <article class="card chart-card">
+        <div class="card-head">
+          <div>
+            <h3>Stopa bezrobocia w województwach</h3>
+            <p class="card-sub">Październik 2026, stan na koniec miesiąca. Kliknij słupek, aby porównać region.</p>
+          </div>
+        </div>
+        <div class="chart-wrap chart-wrap-xl"><canvas id="chartRegions" aria-label="Wykres stopy bezrobocia w 16 województwach w październiku 2026" role="img"></canvas></div>
+      </article>
+
+      <div class="aside-stack">
+        <article class="insight">
+          <span class="mono">Rozpiętość</span>
+          <strong>5,5 p.p.</strong>
+          <p>Między wielkopolskim (3,8%) a warmińsko-mazurskim (9,3%). To więcej niż różnica między Polską a wieloma krajami UE.</p>
+        </article>
+        <article class="insight insight-accent">
+          <span class="mono">Świętokrzyskie</span>
+          <strong>8,4%</strong>
+          <p>Trzecia najwyższa stopa w kraju, o 2,6 p.p. powyżej średniej krajowej. W samym województwie deficyt dotyczy 9 zawodów, w powiecie kieleckim — 20.</p>
+          <a href="#zawody">Zobacz zawody deficytowe w regionie →</a>
+        </article>
+        <article class="insight">
+          <span class="mono">Struktura</span>
+          <strong>87,9%</strong>
+          <p>bezrobotnych w październiku 2026 r. nie miało prawa do zasiłku. Zasiłek pobierało więc około 110 tys. osób.</p>
+        </article>
+      </div>
+    </div>
+
+    <article class="card compare-card">
+      <div class="compare-head">
+        <div>
+          <h3>Porównaj województwa</h3>
+          <p class="card-sub">Wybierz do trzech regionów. Zestawienie pokaże stopę, odchylenie od średniej krajowej i zmianę roczną.</p>
+        </div>
+        <button type="button" class="btn btn-small btn-ghost" id="clearRegions">Wyczyść wybór</button>
+      </div>
+      <div class="region-picker" id="regionPicker" role="group" aria-label="Wybór województw do porównania"></div>
+      <div class="compare-results" id="compareResults" aria-live="polite">
+        <p class="compare-empty">Nie wybrano jeszcze żadnego regionu. Domyślnie pokazujemy Polskę i świętokrzyskie.</p>
+      </div>
+    </article>
+
+    <div class="grid-2 grid-charts">
+      <article class="card chart-card">
+        <div class="card-head">
+          <div>
+            <h3>Kto jest bez pracy</h3>
+            <p class="card-sub">Wybrane kategorie, październik 2026, w tysiącach osób.</p>
+          </div>
+        </div>
+        <div class="chart-wrap chart-wrap-lg"><canvas id="chartStructure" aria-label="Wykres liczby bezrobotnych według wybranych kategorii" role="img"></canvas></div>
+      </article>
+
+      <article class="card">
+        <div class="card-head">
+          <div>
+            <h3>Oferty pracy: więcej, ale nie dla wszystkich</h3>
+            <p class="card-sub">Dane urzędów pracy, październik 2026.</p>
+          </div>
+        </div>
+        <div class="stat-list">
+          <div><span>Oferty zgłoszone w miesiącu</span><strong>34,9 tys.</strong><em class="down">−4,2% r/r</em></div>
+          <div><span>Oferty dostępne na koniec miesiąca</span><strong>48,6 tys.</strong><em class="up">najwyższy poziom w 2026 r.</em></div>
+          <div><span>Oferty z sektora publicznego</span><strong>21,6%</strong><em>o 16,0% mniej zgłoszeń r/r</em></div>
+          <div><span>Oferty niewykorzystane ponad 30 dni</span><strong>46,2%</strong><em>wśród ofert zgłoszonych w miesiącu</em></div>
+          <div><span>Zgłoszone zwolnienia grupowe</span><strong>25,6 tys.</strong><em>204 firmy, stan na 31.10.2026</em></div>
+        </div>
+        <p class="card-foot">Liczba bezrobotnych na jedną ofertę spadła z 22,4 do 18,6 — ale wciąż oznacza, że na jedno zgłoszenie przypada średnio ponad 18 osób zarejestrowanych.</p>
+      </article>
+    </div>
+
+    <article class="table-card">
+      <div class="table-head">
+        <div>
+          <h3>Wszystkie województwa</h3>
+          <p class="card-sub">Kliknij nagłówek, aby sortować. Październik 2026.</p>
+        </div>
+        <span class="mono">16 regionów</span>
+      </div>
+      <div class="table-scroll">
+        <table class="data-table" id="regionsTable">
+          <thead>
+            <tr>
+              <th scope="col"><button type="button" data-sort="name">Województwo <span aria-hidden="true">↕</span></button></th>
+              <th scope="col"><button type="button" data-sort="rate">Stopa <span aria-hidden="true">↕</span></button></th>
+              <th scope="col"><button type="button" data-sort="diff">Odchylenie od Polski <span aria-hidden="true">↕</span></button></th>
+              <th scope="col"><button type="button" data-sort="change">Zmiana r/r <span aria-hidden="true">↕</span></button></th>
+              <th scope="col">Poziom</th>
+            </tr>
+          </thead>
+          <tbody id="regionsTableBody"></tbody>
+        </table>
+      </div>
+      <p class="table-note">Polska: 5,8%. Odchylenie liczone w punktach procentowych. Źródło: <a href="https://ssgk.stat.gov.pl/Rynek_pracy.html" target="_blank" rel="noopener">GUS</a>.</p>
+    </article>
+  </section>
+
+  <!-- 02 LUDZIE -->
+  <section class="section section-tint" id="ludzie" aria-labelledby="ludzieTitle">
+    <header class="section-head">
+      <span class="section-num mono">02</span>
+      <div>
+        <p class="section-kicker">Demografia</p>
+        <h2 id="ludzieTitle">Mniej rąk do pracy, więcej osób starszych</h2>
+        <p class="section-lead">Polska ma 37,3 mln mieszkańców, a mediana wieku zbliża się do 44 lat. Liczba osób w wieku produkcyjnym spada, a prognoza do 2060 r. zakłada dalsze kurczenie się zasobu pracy. To nie jest abstrakcyjna statystyka — to tło każdej decyzji o zatrudnieniu, przekwalifikowaniu i miejscu zamieszkania.</p>
+      </div>
+    </header>
+
+    <div class="demo-kpis">
+      <article><span class="mono">Ludność</span><strong>37,33 mln</strong><p>stan na 31.12.2025</p></article>
+      <article><span class="mono">Wiek produkcyjny</span><strong>21,7 mln</strong><p>58,1% ludności; o 31 tys. mniej niż rok wcześniej (30.06.2026)</p></article>
+      <article><span class="mono">Mediana wieku</span><strong>43,8 lat</strong><p>kobiety 45,4; mężczyźni 42,3</p></article>
+      <article><span class="mono">Wiek poprodukcyjny</span><strong>24,2%</strong><p>wobec 12,8% w 1990 r.</p></article>
+    </div>
+
+    <div class="grid-2 grid-aside">
+      <article class="card chart-card">
+        <div class="card-head">
+          <div>
+            <h3>Struktura wieku ludności, 1990–2060</h3>
+            <p class="card-sub">Udział grup ekonomicznych w populacji. Linia przerywana: prognoza GUS.</p>
+          </div>
+        </div>
+        <div class="chart-wrap chart-wrap-xl"><canvas id="chartAge" aria-label="Wykres udziału grup wieku przedprodukcyjnego, produkcyjnego i poprodukcyjnego w latach 1990–2060" role="img"></canvas></div>
+        <p class="chart-note">Do 2060 r. udział osób w wieku produkcyjnym ma spaść do 48,8%, a poprodukcyjnym wzrosnąć do 35,5%. <a href="https://stat.gov.pl/obszary-tematyczne/ludnosc/prognoza-ludnosci/prognoza-ludnosci-na-lata-2023-2060,11,1.html" target="_blank" rel="noopener">GUS, prognoza ludności 2023–2060</a></p>
+      </article>
+
+      <div class="aside-stack">
+        <article class="insight">
+          <span class="mono">Prognoza 2060</span>
+          <strong>32,9 mln</strong>
+          <p>ludności rezydującej. Osoby w wieku 65 lat i więcej mają stanowić około 30% populacji.</p>
+        </article>
+        <article class="insight">
+          <span class="mono">Obciążenie</span>
+          <strong>756</strong>
+          <p>osób niepracujących na 1000 pracujących w III kw. 2026 r. To miara obciążenia demograficznego.</p>
+        </article>
+        <article class="insight insight-dark">
+          <span class="mono">Wniosek</span>
+          <p>Kurczący się zasób pracy wzmacnia pozycję osób z deficytowymi kwalifikacjami, ale nie wszystkich. W zawodach z nadwyżką kandydatów konkurencja pozostaje wysoka — i rośnie wraz z automatyzacją prostych czynności.</p>
+        </article>
+      </div>
+    </div>
+
+    <div class="grid-2 grid-charts">
+      <article class="card chart-card">
+        <div class="card-head">
+          <div>
+            <h3>Bezrobocie według wieku (BAEL)</h3>
+            <p class="card-sub">III kwartał 2026, procent osób w danej grupie.</p>
+          </div>
+        </div>
+        <div class="chart-wrap"><canvas id="chartBaelAge" aria-label="Wykres stopy bezrobocia według grup wieku według BAEL" role="img"></canvas></div>
+        <p class="chart-note">Najwyższe bezrobocie dotyczy osób 15–24 lata — 12,7%, blisko pięciokrotnie więcej niż w grupie 35–44 lata (2,6%).</p>
+      </article>
+
+      <article class="card">
+        <div class="card-head">
+          <div>
+            <h3>Co z tego wynika dla ciebie</h3>
+            <p class="card-sub">Trzy praktyczne konsekwencje starzenia się społeczeństwa.</p>
+          </div>
+        </div>
+        <div class="implication-list">
+          <div class="implication">
+            <span class="mono">01</span>
+            <div><h4>Większa siła negocjacyjna w deficytach</h4><p>W zawodach takich jak pielęgniarstwo, elektryka, transport czy opieka pracodawcy konkurują o ludzi, nie odwrotnie.</p></div>
+          </div>
+          <div class="implication">
+            <span class="mono">02</span>
+            <div><h4>Popyt przesuwa się do usług opiekuńczych</h4><p>Starzenie się populacji zwiększa zapotrzebowanie na medycynę, opiekę długoterminową i zawody wspierające.</p></div>
+          </div>
+          <div class="implication">
+            <span class="mono">03</span>
+            <div><h4>Wchodzący na rynek muszą się wyróżnić</h4><p>Mniej miejsc pracy nie oznacza mniej kandydatów w popularnych kierunkach. Praktyka i konkretne umiejętności ważą więcej niż sam dyplom.</p></div>
+          </div>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- 03 ZAWODY -->
+  <section class="section" id="zawody" aria-labelledby="zawodyTitle">
+    <header class="section-head">
+      <span class="section-num mono">03</span>
+      <div>
+        <p class="section-kicker">Zapotrzebowanie na pracowników</p>
+        <h2 id="zawodyTitle">Gdzie naprawdę brakuje ludzi</h2>
+        <p class="section-lead">Barometr zawodów 2026 wskazuje 17 zawodów deficytowych w skali kraju — o sześć mniej niż rok wcześniej. Ani jeden zawód nie został oceniony jako nadwyżkowy w co najmniej połowie powiatów, ale lokalnie nadwyżki nadal występują. Poniżej: pełna lista deficytów, skala geograficzna i zawody, w których o pracę trudniej.</p>
+      </div>
+    </header>
+
+    <article class="card chart-card chart-card-wide">
+      <div class="card-head card-head-wrap">
+        <div>
+          <h3>Zawody deficytowe w 2026 r.</h3>
+          <p class="card-sub">Liczba powiatów, w których prognozowany jest deficyt poszukujących pracy. Kliknij branżę, aby filtrować.</p>
+        </div>
+        <div class="filter-chips" id="branchFilter" role="group" aria-label="Filtr branż">
+          <button type="button" class="chip is-active" data-branch="all">Wszystkie</button>
+          <button type="button" class="chip" data-branch="medyczno-opiekuńcza">Medycyna i opieka</button>
+          <button type="button" class="chip" data-branch="TSL">Transport i logistyka</button>
+          <button type="button" class="chip" data-branch="edukacyjna">Edukacja</button>
+          <button type="button" class="chip" data-branch="budowlana">Budownictwo</button>
+          <button type="button" class="chip" data-branch="produkcyjno-przetwórcza">Produkcja</button>
+          <button type="button" class="chip" data-branch="ochrony i bezpieczeństwa">Ochrona</button>
+          <button type="button" class="chip" data-branch="elektro-energetyczna">Elektroenergetyka</button>
+          <button type="button" class="chip" data-branch="finansowo-prawna">Finanse i prawo</button>
+        </div>
+      </div>
+      <div class="chart-wrap chart-wrap-xl"><canvas id="chartDeficit" aria-label="Ranking zawodów deficytowych według liczby powiatów" role="img"></canvas></div>
+      <p class="chart-note">Osiem zawodów jest w kategorii trwałego deficytu nieprzerwanie od 10 lat. <a href="https://psz.praca.gov.pl/documents/d/wojewodzki-urzad-pracy-w-opolu/polska-raport-2026" target="_blank" rel="noopener">Barometr zawodów 2026 — raport krajowy</a></p>
+    </article>
+
+    <div class="grid-2 grid-charts">
+      <article class="table-card">
+        <div class="table-head">
+          <div>
+            <h3>Lista do przejrzenia</h3>
+            <p class="card-sub">Wyszukaj zawód lub branżę. Sortowanie po liczbie powiatów.</p>
+          </div>
+        </div>
+        <div class="search-row">
+          <label class="visually-hidden" for="professionSearch">Szukaj zawodu</label>
+          <input type="search" id="professionSearch" placeholder="np. pielęgniarki, kierowcy, nauczyciele" autocomplete="off">
+          <span class="mono" id="professionCount">17 zawodów</span>
+        </div>
+        <div class="table-scroll table-scroll-tall">
+          <table class="data-table compact" id="professionsTable">
+            <thead>
+              <tr><th scope="col">Zawód</th><th scope="col">Branża</th><th scope="col">Powiaty</th><th scope="col">Zmiana r/r</th></tr>
+            </thead>
+            <tbody></tbody>
+          </table>
+        </div>
+        <p class="table-note">Zmiana liczby powiatów z deficytem względem prognozy na 2025 r.</p>
+      </article>
+
+      <div class="stack-gap">
+        <article class="card">
+          <div class="card-head">
+            <div>
+              <h3>Gdzie kandydatów jest za dużo</h3>
+              <p class="card-sub">Zawody nadwyżkowe lokalnie — w co najmniej 20 powiatach.</p>
+            </div>
+          </div>
+          <ul class="surplus-list">
+            <li><span>technicy ekonomiści</span><strong>88</strong><em>−30 r/r</em></li>
+            <li><span>technicy informatycy</span><strong>64</strong><em>+13 r/r</em></li>
+            <li><span>pracownicy administracyjni i biurowi</span><strong>48</strong><em>+3 r/r</em></li>
+            <li><span>specjaliści ds. badań i analizy danych</span><strong>39</strong><em>+16 r/r</em></li>
+            <li><span>specjaliści nauk humanistycznych</span><strong>35</strong><em>−3 r/r</em></li>
+            <li><span>pracownicy biur podróży</span><strong>30</strong><em>−5 r/r</em></li>
+          </ul>
+          <p class="card-foot">Liczba powiatów z prognozowaną nadwyżką. W skali całego kraju żaden zawód nie przekroczył progu nadwyżki w połowie powiatów — to problem lokalny, nie ogólnokrajowy.</p>
+        </article>
+
+        <article class="card region-card">
+          <div class="card-head">
+            <div>
+              <h3>Twój region: świętokrzyskie</h3>
+              <p class="card-sub">Barometr zawodów 2026 dla województwa i powiatu kieleckiego.</p>
+            </div>
+            <span class="badge">8,4%</span>
+          </div>
+          <p>W województwie deficyt dotyczy <strong>9 zawodów</strong> (5,4% ocenianych) — o siedem mniej niż rok wcześniej. W powiecie kieleckim wskazano <strong>20 zawodów deficytowych</strong>, w samych Kielcach również 20. Najczęściej powtarzające się kierunki to elektryka, transport ciężarowy, medycyna i opieka, budownictwo oraz edukacja zawodowa.</p>
+          <div class="tag-row">
+            <span>elektrycy i energetycy</span><span>kierowcy ciężarówek</span><span>lekarze</span><span>pielęgniarki</span><span>nauczyciele zawodowi</span><span>spawacze</span>
+          </div>
+          <div class="region-links">
+            <a href="https://wupkielce.praca.gov.pl/documents/d/wojewodzki-urzad-pracy-w-kielcach/barometr_zawodow_prognoza_na_2026_-xi_edycja_badania-pdf" target="_blank" rel="noopener">Barometr — województwo świętokrzyskie</a>
+            <a href="https://kielce.praca.gov.pl/oferty-pracy" target="_blank" rel="noopener">Oferty PUP Kielce</a>
+          </div>
+        </article>
+      </div>
+    </div>
+
+    <article class="wide-note">
+      <div class="wide-note-mark mono">Jak czytać Barometr</div>
+      <p>Barometr nie liczy wakatów. To jakościowa prognoza ekspertów powiatowych urzędów pracy, oparta na relacji między napływem kandydatów a zgłaszanym popytem. „Deficyt w 326 powiatach” oznacza, że w tylu powiatach eksperci przewidują trudność z rekrutacją — nie że istnieje tam dokładnie 326 wolnych miejsc.</p>
+    </article>
+  </section>
+
+  <!-- 04 WSPARCIE -->
+  <section class="section section-tint" id="wsparcie" aria-labelledby="wsparcieTitle">
+    <header class="section-head">
+      <span class="section-num mono">04</span>
+      <div>
+        <p class="section-kicker">Państwo, samorząd, fundusze</p>
+        <h2 id="wsparcieTitle">Z czego możesz skorzystać</h2>
+        <p class="section-lead">System wsparcia jest duży i rozproszony: powiatowe urzędy pracy, Krajowy Fundusz Szkoleniowy, PFRON, OHP, samorządy wojewódzkie i fundusze europejskie. Kwoty poniżej obowiązują od 1 września 2026 r., a zasiłki zostały zwaloryzowane od 1 czerwca 2026 r. Filtruj według swojej sytuacji.</p>
+      </div>
+    </header>
+
+    <div class="support-toolbar">
+      <div class="filter-chips" id="supportFilter" role="group" aria-label="Filtr grup odbiorców">
+        <button type="button" class="chip is-active" data-group="all">Wszystko</button>
+        <button type="button" class="chip" data-group="bezrobotni">Bezrobotni</button>
+        <button type="button" class="chip" data-group="pracujacy">Pracujący</button>
+        <button type="button" class="chip" data-group="pracodawcy">Pracodawcy</button>
+        <button type="button" class="chip" data-group="mlodzi">Młodzi</button>
+        <button type="button" class="chip" data-group="rodzice">Rodzice i opiekunowie</button>
+        <button type="button" class="chip" data-group="ozn">Osoby z niepełnosprawnością</button>
+        <button type="button" class="chip" data-group="region">Świętokrzyskie</button>
+      </div>
+      <p class="support-count mono" id="supportCount">16 form wsparcia</p>
+    </div>
+
+    <div class="support-grid" id="supportGrid">
+
+      <article class="support-card" data-groups="bezrobotni">
+        <div class="support-top"><span class="support-tag">Urząd pracy</span><span class="support-amount">1 783,90 zł</span></div>
+        <h3>Zasiłek dla bezrobotnych</h3>
+        <p>Podstawowy: 1 783,90 zł przez pierwsze 90 dni, potem 1 400,90 zł. Podwyższony (120%): 2 140,70 zł i 1 681,10 zł. Prawo do zasiłku ma mniejszość zarejestrowanych — w październiku 2026 r. tylko 12,1%.</p>
+        <p class="support-meta">Dla: osób, które spełniają warunek stażu i utraty pracy</p>
+        <a href="https://psz.praca.gov.pl/pl/rynek-pracy/stawki-kwoty-wskazniki" target="_blank" rel="noopener">Kwoty i warunki →</a>
+      </article>
+
+      <article class="support-card" data-groups="bezrobotni mlodzi">
+        <div class="support-top"><span class="support-tag">Urząd pracy</span><span class="support-amount">2 854,30 zł</span></div>
+        <h3>Staż</h3>
+        <p>Stypendium za staż wynosi 2 854,30 zł miesięcznie (160% podstawowego zasiłku). Staż pozwala zdobyć doświadczenie u pracodawcy bez pełnego etatu, a pracodawca może otrzymać refundację części kosztów.</p>
+        <p class="support-meta">Dla: bezrobotnych do 30. roku życia w pierwszej kolejności</p>
+        <a href="https://psz.praca.gov.pl/pl/rynek-pracy/stawki-kwoty-wskazniki" target="_blank" rel="noopener">Szczegóły →</a>
+      </article>
+
+      <article class="support-card" data-groups="bezrobotni pracujacy">
+        <div class="support-top"><span class="support-tag">Urząd pracy</span><span class="support-amount">2 140,70 zł</span></div>
+        <h3>Szkolenia i bon na kształcenie</h3>
+        <p>W trakcie szkolenia przysługuje stypendium 2 140,70 zł. Bon na kształcenie ustawiczne pokrywa szkolenie do 9 233,20 zł, a pożyczka edukacyjna — do 36 932,60 zł.</p>
+        <p class="support-meta">Dla: bezrobotnych i poszukujących pracy</p>
+        <a href="https://psz.praca.gov.pl/pl/rynek-pracy/stawki-kwoty-wskazniki" target="_blank" rel="noopener">Kwoty →</a>
+      </article>
+
+      <article class="support-card support-featured" data-groups="bezrobotni">
+        <div class="support-top"><span class="support-tag">Urząd pracy</span><span class="support-amount">55 398,78 zł</span></div>
+        <h3>Dotacja na własną firmę</h3>
+        <p>Jednorazowe środki na podjęcie działalności gospodarczej — do 600% przeciętnego wynagrodzenia. Można je też przeznaczyć na przystąpienie do spółdzielni socjalnej.</p>
+        <p class="support-meta">Dla: bezrobotnych i poszukujących pracy</p>
+        <a href="https://psz.praca.gov.pl/pl/rynek-pracy/stawki-kwoty-wskazniki" target="_blank" rel="noopener">Zasady →</a>
+      </article>
+
+      <article class="support-card" data-groups="bezrobotni mlodzi">
+        <div class="support-top"><span class="support-tag">Urząd pracy</span><span class="support-amount">18 466,30 zł</span></div>
+        <h3>Bon na zasiedlenie</h3>
+        <p>Wsparcie dla osoby, która podejmie zatrudnienie poza miejscem zamieszkania i się tam przeprowadzi. Kwota do 200% przeciętnego wynagrodzenia.</p>
+        <p class="support-meta">Dla: bezrobotnych do 30. roku życia</p>
+        <a href="https://psz.praca.gov.pl/pl/rynek-pracy/stawki-kwoty-wskazniki" target="_blank" rel="noopener">Warunki →</a>
+      </article>
+
+      <article class="support-card" data-groups="pracodawcy">
+        <div class="support-top"><span class="support-tag">Urząd pracy</span><span class="support-amount">4 806,00 zł</span></div>
+        <h3>Prace interwencyjne i roboty publiczne</h3>
+        <p>Zwrot części kosztów wynagrodzenia: do 4 806,00 zł przy pracach interwencyjnych, do 5 520,96 zł przy robotach publicznych (50% przeciętnego wynagrodzenia plus składki).</p>
+        <p class="support-meta">Dla: pracodawców i instytucji zatrudniających bezrobotnych</p>
+        <a href="https://psz.praca.gov.pl/pl/rynek-pracy/stawki-kwoty-wskazniki" target="_blank" rel="noopener">Kwoty →</a>
+      </article>
+
+      <article class="support-card" data-groups="pracodawcy">
+        <div class="support-top"><span class="support-tag">Urząd pracy</span><span class="support-amount">36 932,52 zł</span></div>
+        <h3>Wyposażenie stanowiska pracy</h3>
+        <p>Refundacja kosztów wyposażenia lub doposażenia stanowiska: do 400% przeciętnego wynagrodzenia, a w uzasadnionych przypadkach do 600% — maksymalnie 55 398,78 zł.</p>
+        <p class="support-meta">Dla: pracodawców tworzących miejsca pracy</p>
+        <a href="https://psz.praca.gov.pl/pl/rynek-pracy/stawki-kwoty-wskazniki" target="_blank" rel="noopener">Zasady →</a>
+      </article>
+
+      <article class="support-card" data-groups="pracodawcy pracujacy">
+        <div class="support-top"><span class="support-tag">KFS</span><span class="support-amount">70–90%</span></div>
+        <h3>Krajowy Fundusz Szkoleniowy</h3>
+        <p>Dofinansowanie kształcenia ustawicznego: do 90% kosztów dla firm zatrudniających do 9 osób, do 70% dla pozostałych. Limit na uczestnika: 200% przeciętnego wynagrodzenia (ok. 18 466 zł w 2026 r.).</p>
+        <p class="support-meta">Dla: pracodawców i ich pracowników; priorytety na 2026 r. obejmują AI, kompetencje cyfrowe i zawody deficytowe</p>
+        <a href="https://psz.praca.gov.pl/pl/dla-pracodawcow-i-przedsiebiorcow/podnoszenie-kompetencji-i-kwalifikacji-pracownikow-i-kandydatow-do-pracy/krajowy-fundusz-szkoleniowy" target="_blank" rel="noopener">Priorytety i nabory →</a>
+      </article>
+
+      <article class="support-card" data-groups="rodzice pracujacy">
+        <div class="support-top"><span class="support-tag">Urząd pracy</span><span class="support-amount">2 403,00 zł</span></div>
+        <h3>Powrót rodzica na rynek pracy</h3>
+        <p>Świadczenie aktywizacyjne dla pracodawcy zatrudniającego rodzica lub opiekuna wracającego po przerwie: 2 403,00 zł przy pełnym etacie, 1 201,50 zł przy co najmniej połowie etatu.</p>
+        <p class="support-meta">Dla: rodziców i opiekunów osób zależnych</p>
+        <a href="https://psz.praca.gov.pl/pl/rynek-pracy/stawki-kwoty-wskazniki" target="_blank" rel="noopener">Szczegóły →</a>
+      </article>
+
+      <article class="support-card" data-groups="pracodawcy pracujacy">
+        <div class="support-top"><span class="support-tag">Urząd pracy</span><span class="support-amount">2 403,00 zł</span></div>
+        <h3>Zatrudnienie osoby 50+</h3>
+        <p>Dofinansowanie wynagrodzenia za zatrudnienie bezrobotnego po 50. roku życia — do 50% minimalnego wynagrodzenia miesięcznie. Dodatkowo grant 14 418,00 zł na utworzenie stanowiska pracy zdalnej.</p>
+        <p class="support-meta">Dla: pracodawców zatrudniających osoby starsze</p>
+        <a href="https://psz.praca.gov.pl/pl/rynek-pracy/stawki-kwoty-wskazniki" target="_blank" rel="noopener">Kwoty →</a>
+      </article>
+
+      <article class="support-card" data-groups="ozn pracodawcy">
+        <div class="support-top"><span class="support-tag">PFRON</span><span class="support-amount">2 760 zł</span></div>
+        <h3>Dofinansowanie do wynagrodzenia</h3>
+        <p>Miesięcznie: 2 760 zł przy znacznym stopniu niepełnosprawności, 1 550 zł przy umiarkowanym, 575 zł przy lekkim. Dla schorzeń specjalnych odpowiednio 4 140 zł, 2 585 zł i 1 265 zł. Nie więcej niż 75–90% kosztów płacy.</p>
+        <p class="support-meta">Dla: pracodawców zatrudniających osoby z niepełnosprawnością</p>
+        <a href="https://www.pfron.gov.pl/pracodawcy/dofinansowanie-wynagrodzen/" target="_blank" rel="noopener">PFRON →</a>
+      </article>
+
+      <article class="support-card" data-groups="ozn">
+        <div class="support-top"><span class="support-tag">PFRON</span><span class="support-amount">programy</span></div>
+        <h3>Aktywny samorząd i zatrudnienie wspomagane</h3>
+        <p>Program „Aktywny samorząd” finansuje likwidację barier i aktywizację zawodową. Konkurs „Czas na aktywność” wspiera wejście na rynek pracy, a „Stabilne zatrudnienie” — zatrudnienie w administracji i służbie publicznej.</p>
+        <p class="support-meta">Dla: osób z niepełnosprawnością i organizacji je wspierających</p>
+        <a href="https://www.pfron.gov.pl/osoby-niepelnosprawne/aktywizacja-zawodowa/" target="_blank" rel="noopener">Programy PFRON →</a>
+      </article>
+
+      <article class="support-card" data-groups="mlodzi bezrobotni">
+        <div class="support-top"><span class="support-tag">OHP</span><span class="support-amount">14–30 lat</span></div>
+        <h3>Ochotnicze Hufce Pracy</h3>
+        <p>Bezpłatne pośrednictwo pracy, doradztwo zawodowe, szkolenia i przygotowanie zawodowe dla młodzieży. Program „Gwarancje dla młodzieży” obejmuje osoby z grupy NEET — niepracujące i nieuczące się.</p>
+        <p class="support-meta">Dla: osób w wieku 14–30 lat, w tym zagrożonych wykluczeniem</p>
+        <a href="https://ohp.pl/rozwoj-zawodowy" target="_blank" rel="noopener">OHP — rozwój zawodowy →</a>
+      </article>
+
+      <article class="support-card" data-groups="pracujacy bezrobotni">
+        <div class="support-top"><span class="support-tag">Fundusze europejskie</span><span class="support-amount">BUR</span></div>
+        <h3>Dofinansowanie szkoleń w Świętokrzyskiem</h3>
+        <p>WUP w Kielcach realizuje projekt „Buduj swój rozwój” — dorośli mieszkańcy województwa mogą uzyskać dofinansowanie kursów, szkoleń, kwalifikacyjnych kursów zawodowych i studiów podyplomowych za pośrednictwem Bazy Usług Rozwojowych.</p>
+        <p class="support-meta">Dla: dorosłych mieszkańców województwa świętokrzyskiego</p>
+        <a href="https://psz.praca.gov.pl/web/wojewodzki-urzad-pracy-w-kielcach/baza-uslug-rozwojowych/dla-osob-indywidualnych" target="_blank" rel="noopener">WUP Kielce →</a>
+      </article>
+
+      <article class="support-card" data-groups="bezrobotni region">
+        <div class="support-top"><span class="support-tag">PUP Kielce</span><span class="support-amount">2026–2027</span></div>
+        <h3>„Twoja nowa droga”</h3>
+        <p>Projekt Powiatowego Urzędu Pracy w Kielcach realizowany od 1 października 2026 r. do 31 grudnia 2027 r. w ramach Funduszy Europejskich dla Świętokrzyskiego. Obejmuje szkolenia i wsparcie w powrocie na rynek pracy.</p>
+        <p class="support-meta">Dla: mieszkańców powiatu kieleckiego</p>
+        <a href="https://kielce.praca.gov.pl/rynek-pracy-pelen-szans-" target="_blank" rel="noopener">PUP Kielce →</a>
+      </article>
+
+      <article class="support-card" data-groups="pracujacy mlodzi">
+        <div class="support-top"><span class="support-tag">EURES</span><span class="support-amount">UE</span></div>
+        <h3>Praca i doradztwo w Unii Europejskiej</h3>
+        <p>Sieć EURES oferuje oferty pracy za granicą, pomoc w przygotowaniu CV i listu motywacyjnego oraz informacje o warunkach życia i pracy w krajach UE. W Polsce działa przez wojewódzkie urzędy pracy.</p>
+        <p class="support-meta">Dla: osób rozważających pracę w innym kraju UE</p>
+        <a href="https://eures.europa.eu/index_pl" target="_blank" rel="noopener">EURES →</a>
+      </article>
+
+    </div>
+
+    <div class="process">
+      <h3>Jak zacząć w urzędzie pracy — cztery kroki</h3>
+      <ol class="process-list">
+        <li><span class="mono">01</span><div><h4>Zarejestruj się</h4><p>Osobiście lub przez praca.gov.pl. Potrzebujesz dokumentu tożsamości i świadectw pracy. Rejestracja jest bezpłatna.</p></div></li>
+        <li><span class="mono">02</span><div><h4>Ustal profil i plan</h4><p>Doradca klienta ocenia sytuację i przygotowuje indywidualny plan działania. Warto przynieść CV i dokumenty potwierdzające kwalifikacje.</p></div></li>
+        <li><span class="mono">03</span><div><h4>Wybierz formę</h4><p>Staż, szkolenie, bon, dotacja, praca subsydiowana — nie każda forma jest dostępna w każdym powiecie i miesiącu. Zapytaj o aktualne nabory.</p></div></li>
+        <li><span class="mono">04</span><div><h4>Pilnuj terminów</h4><p>Status bezrobotnego wymaga kontaktu z urzędem co najmniej raz na 90 dni. Warto pilnować terminów, bo brak kontaktu prowadzi do wykreślenia z ewidencji.</p></div></li>
+      </ol>
+    </div>
+
+    <p class="section-disclaimer">Kwoty mają charakter poglądowy i mogą się różnić w zależności od powiatu, typu projektu i dostępności środków. Przed złożeniem wniosku sprawdź aktualny regulamin w swoim urzędzie pracy. To materiał informacyjny, nie porada prawna.</p>
+  </section>
+
+  <!-- 05 PORADNIK -->
+  <section class="section" id="poradnik" aria-labelledby="poradnikTitle">
+    <header class="section-head">
+      <span class="section-num mono">05</span>
+      <div>
+        <p class="section-kicker">Praktyka</p>
+        <h2 id="poradnikTitle">Dokumenty, które otwierają drzwi</h2>
+        <p class="section-lead">Dobre CV nie gwarantuje pracy, ale złe CV zamyka drzwi przed rozmową. Poniżej konkretne struktury, przykłady i listy kontrolne — bez ogólników. Zaznaczaj wykonane punkty — lista kontrolna działa w tej sesji.</p>
+      </div>
+    </header>
+
+    <div class="guide-grid">
+      <details class="guide" open>
+        <summary>
+          <span class="mono">01</span>
+          <span class="guide-title">CV, które przechodzi filtr</span>
+          <span class="guide-arrow" aria-hidden="true"></span>
+        </summary>
+        <div class="guide-body">
+          <p class="guide-lead">Rekruter patrzy na CV średnio kilkadziesiąt sekund, a system ATS może nigdy nie pokazać go człowiekowi. Liczy się struktura, słowa kluczowe z ogłoszenia i konkretne efekty.</p>
+          <div class="guide-cols">
+            <div>
+              <h4>Struktura</h4>
+              <ol class="numbered">
+                <li><strong>Nagłówek:</strong> imię, nazwisko, miasto, telefon, e-mail, LinkedIn lub portfolio. Bez pełnego adresu i daty urodzenia, chyba że pracodawca wymaga.</li>
+                <li><strong>Podsumowanie (2–3 linie):</strong> stanowisko, lata doświadczenia, jedna specjalizacja, jeden mierzalny efekt.</li>
+                <li><strong>Doświadczenie:</strong> od najnowszego. Stanowisko, firma, okres, 2–4 punkty z efektem.</li>
+                <li><strong>Umiejętności:</strong> twarde narzędzia i technologie, oddzielone od miękkich. Nazywaj je tak, jak w ofercie.</li>
+                <li><strong>Edukacja i certyfikaty:</strong> bez ocen ze szkoły średniej, jeśli masz wykształcenie wyższe.</li>
+                <li><strong>Klauzula RODO:</strong> krótka zgoda na przetwarzanie danych.</li>
+              </ol>
+            </div>
+            <div>
+              <h4>Zasady, które robią różnicę</h4>
+              <ul class="bullets">
+                <li><strong>Jeden dokument — jedna oferta.</strong> Dopasuj słowa kluczowe do konkretnego ogłoszenia.</li>
+                <li><strong>Efekt zamiast obowiązku.</strong> Nie „obsługa klienta”, tylko „obsługa 60 klientów dziennie, wzrost satysfakcji o 12 p.p.”.</li>
+                <li><strong>Format:</strong> PDF, nazwa pliku „Imię_Nazwisko_CV.pdf”, czcionka 10–12 pkt, marginesy 1,5–2 cm.</li>
+                <li><strong>Bez tabel i grafik</strong> w wersji do systemów ATS. Kolumny mogą zostać odczytane w złej kolejności.</li>
+                <li><strong>Jedna strona</strong> do około 8–10 lat doświadczenia; dwie, jeśli naprawdę trzeba.</li>
+                <li><strong>Bez zdjęcia</strong>, jeśli ogłoszenie go nie wymaga. W Polsce nadal bywa oczekiwane, ale nie jest obowiązkowe.</li>
+              </ul>
+            </div>
+          </div>
+          <h4>Lista kontrolna przed wysłaniem</h4>
+          <ul class="checklist" data-checklist="cv">
+            <li><label><input type="checkbox" data-step="cv1"><span>CV jest dopasowane do konkretnej oferty i zawiera jej słowa kluczowe</span></label></li>
+            <li><label><input type="checkbox" data-step="cv2"><span>Każdy punkt doświadczenia zawiera efekt, liczbę lub zakres odpowiedzialności</span></label></li>
+            <li><label><input type="checkbox" data-step="cv3"><span>Dane kontaktowe są aktualne, e-mail brzmi profesjonalnie</span></label></li>
+            <li><label><input type="checkbox" data-step="cv4"><span>Plik jest w PDF, nazwany imieniem i nazwiskiem, bez literówek</span></label></li>
+            <li><label><input type="checkbox" data-step="cv5"><span>Nie ma luk w datach bez wyjaśnienia lub są krótko opisane</span></label></li>
+          </ul>
+          <div class="progress-mini"><span></span><em>0 z 5</em></div>
+        </div>
+      </details>
+
+      <details class="guide">
+        <summary>
+          <span class="mono">02</span>
+          <span class="guide-title">List motywacyjny bez banałów</span>
+          <span class="guide-arrow" aria-hidden="true"></span>
+        </summary>
+        <div class="guide-body">
+          <p class="guide-lead">List nie powtarza CV. Wyjaśnia dwie rzeczy: dlaczego ta firma i dlaczego ty. Maksymalnie jedna strona, cztery–pięć akapitów, ton rzeczowy.</p>
+          <div class="letter">
+            <div class="letter-head">
+              <span class="mono">Szablon</span>
+              <button type="button" class="btn btn-small btn-ghost" id="copyLetter">Kopiuj tekst</button>
+            </div>
+            <div class="letter-body" id="letterTemplate">
+              <p>Damian Kita<br>Kielce · 600 000 000 · damian@example.com</p>
+              <p>Kielce, 8 grudnia 2026 r.</p>
+              <p><strong>Firma XYZ Sp. z o.o.</strong><br>ul. Przykładowa 1, 25-001 Kielce</p>
+              <p><strong>Dotyczcy: aplikacja na stanowisko [nazwa stanowiska]</strong></p>
+              <p>Szanowna Pani / Szanowny Panie,</p>
+              <p>W odpowiedzi na ogłoszenie opublikowane na [portalu] chcę aplikować na stanowisko [nazwa]. W ogłoszeniu zwróciliście Państwo uwagę na [konkret: samodzielność, znajomość programu, doświadczenie w obsłudze klienta]. To obszar, w którym mam konkretne wyniki: [fakt i liczba, np. „w ostatnim roku obsłużyłem 120 klientów miesięcznie i skróciłem czas odpowiedzi o 30%”].</p>
+              <p>W firmie [nazwa] odpowiadałem za [zakres]. Największą wartością, którą mogę wnieść do Państwa zespołu, jest [umiejętność] połączona z [druga umiejętność]. Wiem, że [nazwa firmy] rozwija [obszar] — chcę w tym uczestniczyć, bo [powód związany z firmą, nie ogólny].</p>
+              <p>Chętnie opowiem o swoich doświadczeniach na rozmowie i odpowiem na pytania. Dziękuję za czas poświęcony na lekturę aplikacji.</p>
+              <p>Z poważaniem,<br>Damian Kita</p>
+              <p class="letter-foot">Załączniki: CV, portfolio. Wyrażam zgodę na przetwarzanie moich danych osobowych w celu rekrutacji.</p>
+            </div>
+          </div>
+          <div class="guide-cols">
+            <div>
+              <h4>Co działa</h4>
+              <ul class="bullets">
+                <li>Konkretny powód aplikacji do tej firmy — produkt, projekt, wartości, rozwój.</li>
+                <li>Dowód zamiast deklaracji: projekt, liczba, sytuacja.</li>
+                <li>Adresat imienny, jeśli znasz osobę rekrutującą.</li>
+                <li>Język korzyści: co wniesiesz, nie czego oczekujesz.</li>
+              </ul>
+            </div>
+            <div>
+              <h4>Czego unikać</h4>
+              <ul class="bullets">
+                <li>„Jestem osobą dynamiczną i kreatywną” — bez dowodu to puste zdanie.</li>
+                <li>Kopiowania całego CV.</li>
+                <li>Narzekania na poprzedniego pracodawcę.</li>
+                <li>Ogólnych pochwał firmy bez odniesienia do faktów.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </details>
+
+      <details class="guide">
+        <summary>
+          <span class="mono">03</span>
+          <span class="guide-title">Portfolio, także bez doświadczenia</span>
+          <span class="guide-arrow" aria-hidden="true"></span>
+        </summary>
+        <div class="guide-body">
+          <p class="guide-lead">Portfolio to dowód, że potrafisz zrobić to, o czym mówisz. Nie musi być duże — musi być konkretne i łatwe do przejrzenia w kilka minut.</p>
+          <div class="guide-cols">
+            <div>
+              <h4>Struktura projektu</h4>
+              <ol class="numbered">
+                <li><strong>Problem:</strong> jedna–dwie linie kontekstu. Dla kogo, po co.</li>
+                <li><strong>Twoja rola:</strong> co dokładnie zrobiłeś, z kim, w jakim czasie.</li>
+                <li><strong>Proces:</strong> 2–4 kroki lub szkice, decyzje, kompromisy.</li>
+                <li><strong>Efekt:</strong> liczba, wdrożenie, opinia, przed/po.</li>
+                <li><strong>Czego się nauczyłeś:</strong> jedno zdanie, które pokazuje dojrzałość.</li>
+              </ol>
+            </div>
+            <div>
+              <h4>Pomysły, gdy brakuje zleceń</h4>
+              <ul class="bullets">
+                <li><strong>Projekt dla lokalnej firmy:</strong> audyt strony, redesign ulotki, analiza oferty — zapytaj o zgodę na publikację.</li>
+                <li><strong>Zadanie z kursu:</strong> przebuduj je tak, aby wyglądało jak realne zlecenie, z briefem i ograniczeniami.</li>
+                <li><strong>Wolontariat:</strong> strona lub kampania dla fundacji to prawdziwy projekt i prawdziwy efekt.</li>
+                <li><strong>Case study z obecnej pracy:</strong> zanonimizuj dane i opisz proces, nie poufne liczby.</li>
+              </ul>
+            </div>
+          </div>
+          <h4>Lista kontrolna portfolio</h4>
+          <ul class="checklist" data-checklist="portfolio">
+            <li><label><input type="checkbox" data-step="pf1"><span>3–5 projektów, każdy z problemem, rolą i efektem</span></label></li>
+            <li><label><input type="checkbox" data-step="pf2"><span>Strona lub PDF otwiera się w mniej niż 5 sekund i działa na telefonie</span></label></li>
+            <li><label><input type="checkbox" data-step="pf3"><span>Link jest w CV, na LinkedIn i w stopce e-maila</span></label></li>
+            <li><label><input type="checkbox" data-step="pf4"><span>Brak danych poufnych i cudzych projektów bez zgody</span></label></li>
+          </ul>
+          <div class="progress-mini"><span></span><em>0 z 4</em></div>
+        </div>
+      </details>
+
+      <details class="guide">
+        <summary>
+          <span class="mono">04</span>
+          <span class="guide-title">Rozmowa kwalifikacyjna</span>
+          <span class="guide-arrow" aria-hidden="true"></span>
+        </summary>
+        <div class="guide-body">
+          <p class="guide-lead">Rozmowa to nie egzamin z wiedzy, ale sprawdzian sposobu myślenia i dopasowania. Przygotuj historie, nie skrypty.</p>
+          <div class="guide-cols">
+            <div>
+              <h4>Metoda STAR</h4>
+              <p><strong>S</strong>ytuacja, <strong>T</strong>ask (zadanie), <strong>A</strong>kcja, <strong>R</strong>ezultat. Każda historia powinna trwać 60–90 sekund i kończyć się liczbą lub konkretnym skutkiem.</p>
+              <p>Przykład: „W poprzedniej pracy (S) w dziale obsługi klienta wzrosła liczba reklamacji (T). Wprowadziłem szablon odpowiedzi i skróciłem czas reakcji o 30% (A), co obniżyło liczbę eskalacji o jedną czwartą (R)”.</p>
+            </div>
+            <div>
+              <h4>Pytania, które warto zadać</h4>
+              <ul class="bullets">
+                <li>Jak wygląda pierwsze 90 dni na tym stanowisku?</li>
+                <li>Po czym poznam, że wykonuję pracę dobrze?</li>
+                <li>Jak zespół podejmuje decyzje i dzieli się wiedzą?</li>
+                <li>Jakie są największe wyzwania w najbliższym półroczu?</li>
+              </ul>
+            </div>
+          </div>
+          <h4>Lista kontrolna</h4>
+          <ul class="checklist" data-checklist="interview">
+            <li><label><input type="checkbox" data-step="iv1"><span>Mam 5 historii w formacie STAR, w tym jedną o porażce</span></label></li>
+            <li><label><input type="checkbox" data-step="iv2"><span>Znam firmę: produkt, klientów, ostatnie publikacje, konkurencję</span></label></li>
+            <li><label><input type="checkbox" data-step="iv3"><span>Przygotowałem 3 pytania do pracodawcy</span></label></li>
+            <li><label><input type="checkbox" data-step="iv4"><span>Wiem, ile chcę zarabiać — widełki, nie jedna liczba</span></label></li>
+            <li><label><input type="checkbox" data-step="iv5"><span>Po rozmowie wysyłam krótki e-mail z podziękowaniem</span></label></li>
+          </ul>
+          <div class="progress-mini"><span></span><em>0 z 5</em></div>
+        </div>
+      </details>
+
+      <details class="guide">
+        <summary>
+          <span class="mono">05</span>
+          <span class="guide-title">LinkedIn i obecność online</span>
+          <span class="guide-arrow" aria-hidden="true"></span>
+        </summary>
+        <div class="guide-body">
+          <p class="guide-lead">Profil na LinkedIn to dziś drugie CV — częściej czytane przez rekruterów niż dokument w załączniku. Nie musi być aktywny codziennie, ale powinien być kompletny.</p>
+          <div class="guide-cols">
+            <div>
+              <h4>Elementy, które warto uzupełnić</h4>
+              <ul class="bullets">
+                <li><strong>Nagłówek:</strong> stanowisko + specjalizacja + efekt. Nie tylko „Szukam pracy”.</li>
+                <li><strong>O mnie:</strong> 3 krótkie akapity — kim jesteś, co robisz najlepiej, czego szukasz.</li>
+                <li><strong>Doświadczenie:</strong> te same efekty co w CV, ale napisane językiem rozmowy.</li>
+                <li><strong>Umiejętności:</strong> 10–15 najważniejszych, zgodnych z kierunkiem.</li>
+                <li><strong>Aktywność:</strong> komentarz lub krótki wpis raz w tygodniu wystarczy.</li>
+              </ul>
+            </div>
+            <div>
+              <h4>Czego nie robić</h4>
+              <ul class="bullets">
+                <li>Wysyłać identycznej wiadomości do 100 osób jednego dnia.</li>
+                <li>Publikować poufnych informacji o pracodawcy.</li>
+                <li>Pisać „zainteresowany każdą ofertą” — to sygnał braku kierunku.</li>
+                <li>Kopiować ogólnikowych opisów ze stron firm.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </details>
+
+      <details class="guide">
+        <summary>
+          <span class="mono">06</span>
+          <span class="guide-title">Negocjacje wynagrodzenia</span>
+          <span class="guide-arrow" aria-hidden="true"></span>
+        </summary>
+        <div class="guide-body">
+          <p class="guide-lead">Punkt odniesienia to mediana, nie średnia. W styczniu 2026 r. mediana wynagrodzeń w gospodarce narodowej wyniosła 7 530,45 zł brutto, podczas gdy średnia — 9 698,95 zł. Kilka osób z bardzo wysokimi pensjami podnosi średnią.</p>
+          <div class="guide-cols">
+            <div>
+              <h4>Przygotowanie</h4>
+              <ol class="numbered">
+                <li>Sprawdź widełki na portalach i w raportach branżowych.</li>
+                <li>Ustal swoją wartość: zakres obowiązków, efekty, rzadkość umiejętności.</li>
+                <li>Podaj widełki z dolną granicą, którą naprawdę akceptujesz.</li>
+                <li>Licz całość: premia, nadgodziny, benefit, dojazd, elastyczność.</li>
+              </ol>
+            </div>
+            <div>
+              <h4>W rozmowie</h4>
+              <ul class="bullets">
+                <li>Nie podawaj pierwszej liczby, jeśli możesz zapytać o budżet stanowiska.</li>
+                <li>Argumentuj efektami, nie potrzebami.</li>
+                <li>Milczenie po odpowiedzi jest w porządku — daj drugiej stronie chwilę.</li>
+                <li>Uzgodnienia domykaj pisemnie w ofercie.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </details>
+    </div>
+  </section>
+
+  <!-- 06 SCENARIUSZE -->
+  <section class="section section-dark" id="scenariusze" aria-labelledby="scenariuszeTitle">
+    <header class="section-head">
+      <span class="section-num mono">06</span>
+      <div>
+        <p class="section-kicker">Sześć punktów startowych</p>
+        <h2 id="scenariuszeTitle">Wybierz swoją sytuację</h2>
+        <p class="section-lead">Ta sama gospodarka stawia różne wyzwania przed uczniem, rodzicem wracającym po przerwie i osobą po 50. roku życia. Poniższe scenariusze łączą dane z konkretnym planem działania.</p>
+      </div>
+    </header>
+
+    <div class="scenario-tabs" role="tablist" aria-label="Scenariusze">
+      <button type="button" role="tab" aria-selected="true" aria-controls="sc-uczen" id="tab-uczen" class="is-active">Uczeń i student</button>
+      <button type="button" role="tab" aria-selected="false" aria-controls="sc-absolwent" id="tab-absolwent" tabindex="-1">Pierwsza praca</button>
+      <button type="button" role="tab" aria-selected="false" aria-controls="sc-zmiana" id="tab-zmiana" tabindex="-1">Zmiana zawodu</button>
+      <button type="button" role="tab" aria-selected="false" aria-controls="sc-50" id="tab-50" tabindex="-1">45+</button>
+      <button type="button" role="tab" aria-selected="false" aria-controls="sc-rodzic" id="tab-rodzic" tabindex="-1">Powrót po przerwie</button>
+      <button type="button" role="tab" aria-selected="false" aria-controls="sc-ozn" id="tab-ozn" tabindex="-1">Niepełnosprawność</button>
+    </div>
+
+    <div class="scenario-panels">
+      <article class="scenario-panel is-active" id="sc-uczen" role="tabpanel" aria-labelledby="tab-uczen">
+        <div class="scenario-cols">
+          <div>
+            <p class="scenario-label mono">Twoja sytuacja</p>
+            <h3>Uczysz się i myślisz o pierwszej pracy</h3>
+            <p>Stopa bezrobocia osób w wieku 15–24 lata wynosi 12,7% według BAEL — blisko pięciokrotnie więcej niż w grupie 35–44 lata. To normalne: młodzi mają mniej doświadczenia i częściej pracują sezonowo. Kluczowe jest zdobycie pierwszego udokumentowanego doświadczenia jeszcze przed ukończeniem nauki.</p>
+            <div class="scenario-stats">
+              <div><strong>12,7%</strong><span>bezrobocie 15–24 lata</span></div>
+              <div><strong>24,4%</strong><span>bezrobotni poniżej 30 lat</span></div>
+              <div><strong>14–30</strong><span>wiek objęty wsparciem OHP</span></div>
+            </div>
+          </div>
+          <div>
+            <p class="scenario-label mono">Plan</p>
+            <ol class="scenario-steps">
+              <li>Wybierz kierunek z deficytu, nie z mody. Sprawdź Barometr dla swojego powiatu.</li>
+              <li>Zbuduj jeden projekt lub praktykę, którą pokażesz w portfolio.</li>
+              <li>Zapisz się do OHP lub szkolnego biura karier — doradztwo jest bezpłatne.</li>
+              <li>Zrób CV już na drugim roku; aktualizuj je po każdym projekcie.</li>
+              <li>Szukaj stażu w urzędzie pracy i u pracodawców, nie tylko w portalach.</li>
+              <li>Na rozmowie pytaj o zakres obowiązków i możliwość rozwoju, nie tylko o stawkę.</li>
+            </ol>
+            <div class="scenario-links">
+              <a href="https://ohp.pl/rozwoj-zawodowy" target="_blank" rel="noopener">OHP — wsparcie dla młodzieży</a>
+              <a href="https://barometrzawodow.pl/modul/prognozy-na-plakatach?form-group[]=all&publication=national&year=2026" target="_blank" rel="noopener">Barometr zawodów 2026</a>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <article class="scenario-panel" id="sc-absolwent" role="tabpanel" aria-labelledby="tab-absolwent" hidden>
+        <div class="scenario-cols">
+          <div>
+            <p class="scenario-label mono">Twoja sytuacja</p>
+            <h3>Kończysz szkołę lub studia i szukasz pierwszej stałej pracy</h3>
+            <p>W październiku 2026 r. absolwenci stanowili 4,1% zarejestrowanych bezrobotnych — 36,7 tys. osób. Rynek nie jest zamknięty, ale w popularnych kierunkach konkurencja jest większa niż w zawodach technicznych. Liczy się nie dyplom, lecz dowód umiejętności i elastyczność.</p>
+            <div class="scenario-stats">
+              <div><strong>36,7 tys.</strong><span>bezrobotni absolwenci</span></div>
+              <div><strong>3,5%</strong><span>stopa BAEL ogółem</span></div>
+              <div><strong>8,4 mies.</strong><span>przeciętny czas szukania pracy</span></div>
+            </div>
+          </div>
+          <div>
+            <p class="scenario-label mono">Plan</p>
+            <ol class="scenario-steps">
+              <li>Zarejestruj się w PUP — nawet jeśli nie masz prawa do zasiłku, zyskujesz dostęp do staży i szkoleń.</li>
+              <li>Wybierz dwie ścieżki: wymarzoną i bezpieczną. Aplikuj równolegle.</li>
+              <li>Zbuduj portfolio z 3 projektów; każdy opisz problemem i efektem.</li>
+              <li>Napisz list motywacyjny do 5 firm, nie do 50. Jakość ponad wolumen.</li>
+              <li>Przygotuj historie STAR i pytania do pracodawcy.</li>
+              <li>Rozważ bon na zasiedlenie, jeśli praca jest w innym mieście.</li>
+            </ol>
+            <div class="scenario-links">
+              <a href="#poradnik">Poradnik: CV i list</a>
+              <a href="#wsparcie">Bon na zasiedlenie — 18 466,30 zł</a>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <article class="scenario-panel" id="sc-zmiana" role="tabpanel" aria-labelledby="tab-zmiana" hidden>
+        <div class="scenario-cols">
+          <div>
+            <p class="scenario-label mono">Twoja sytuacja</p>
+            <h3>Masz doświadczenie, ale twoja branża się kurczy</h3>
+            <p>W październiku 2026 r. 40,0 tys. bezrobotnych (4,4%) to osoby zwolnione z przyczyn dotyczących zakładu pracy, a 204 firmy zgłosiły planowane zwolnienia grupowe obejmujące 25,6 tys. osób. Zmiana zawodu po 30. roku życia jest realna, ale wymaga wyboru kierunku, w którym popyt rzeczywiście rośnie, i zaakceptowania krótkiego spadku dochodów.</p>
+            <div class="scenario-stats">
+              <div><strong>40,0 tys.</strong><span>zwolnienia z przyczyn zakładu</span></div>
+              <div><strong>17</strong><span>zawodów deficytowych</span></div>
+              <div><strong>9 233,20 zł</strong><span>bon na kształcenie</span></div>
+            </div>
+          </div>
+          <div>
+            <p class="scenario-label mono">Plan</p>
+            <ol class="scenario-steps">
+              <li>Zmapuj swoje umiejętności przenośne: obsługa klienta, logistyka, nadzór, komunikacja.</li>
+              <li>Wybierz zawód deficytowy, który skraca drogę — np. spawacz, elektryk, kierowca, opiekun.</li>
+              <li>Sprawdź KFS u pracodawcy lub bon na kształcenie w PUP.</li>
+              <li>Zbuduj portfolio z dotychczasowych projektów, nie tylko z nowego zawodu.</li>
+              <li>Szukaj pracodawców, którzy finansują przekwalifikowanie — to coraz częstsza praktyka.</li>
+              <li>Negocjuj okres przejściowy i wynagrodzenie startowe na piśmie.</li>
+            </ol>
+            <div class="scenario-links">
+              <a href="https://psz.praca.gov.pl/pl/dla-pracodawcow-i-przedsiebiorcow/podnoszenie-kompetencji-i-kwalifikacji-pracownikow-i-kandydatow-do-pracy/krajowy-fundusz-szkoleniowy" target="_blank" rel="noopener">KFS 2026</a>
+              <a href="#zawody">Lista zawodów deficytowych</a>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <article class="scenario-panel" id="sc-50" role="tabpanel" aria-labelledby="tab-50" hidden>
+        <div class="scenario-cols">
+          <div>
+            <p class="scenario-label mono">Twoja sytuacja</p>
+            <h3>Masz po 45 lat i szukasz pracy albo chcesz ją zmienić</h3>
+            <p>Osoby powyżej 50. roku życia stanowiły 26,6% bezrobotnych — 240,5 tys. osób. To grupa, wobec której pracodawcy często mają uprzedzenia, mimo że właśnie tu doświadczenie i stabilność są najmocniejszym atutem. Państwo przewidziało dla niej odrębne instrumenty.</p>
+            <div class="scenario-stats">
+              <div><strong>240,5 tys.</strong><span>bezrobotni 50+</span></div>
+              <div><strong>2 403 zł</strong><span>dofinansowanie zatrudnienia</span></div>
+              <div><strong>200%</strong><span>przeciętnego wynagrodzenia — limit KFS</span></div>
+            </div>
+          </div>
+          <div>
+            <p class="scenario-label mono">Plan</p>
+            <ol class="scenario-steps">
+              <li>Zbuduj CV funkcjonalne: najpierw kompetencje, potem chronologia — bez eksponowania wieku.</li>
+              <li>Wybierz 3–5 firm, w których twoje doświadczenie rozwiązuje konkretny problem.</li>
+              <li>Zapytaj PUP o dofinansowanie zatrudnienia 50+ i szkolenia z KFS.</li>
+              <li>Odśwież kompetencje cyfrowe — to najczęstszy wymóg w ofertach.</li>
+              <li>Rozważ doradztwo zawodowe i wsparcie w zmianie kwalifikacji.</li>
+              <li>Na rozmowie podkreślaj przewidywalność, samodzielność i umiejętność uczenia młodszych.</li>
+            </ol>
+            <div class="scenario-links">
+              <a href="#wsparcie">Dofinansowanie 50+</a>
+              <a href="https://psz.praca.gov.pl/web/wojewodzki-urzad-pracy-w-kielcach/baza-uslug-rozwojowych/dla-osob-indywidualnych" target="_blank" rel="noopener">Szkolenia BUR — świętokrzyskie</a>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <article class="scenario-panel" id="sc-rodzic" role="tabpanel" aria-labelledby="tab-rodzic" hidden>
+        <div class="scenario-cols">
+          <div>
+            <p class="scenario-label mono">Twoja sytuacja</p>
+            <h3>Wracasz do pracy po przerwie na dziecko lub opiekę</h3>
+            <p>Obowiązki rodzinne były powodem bierności zawodowej 16,0% osób w wieku produkcyjnym w III kw. 2026 r. Powrót jest możliwy, ale wymaga zaplanowania czasu, formy zatrudnienia i wsparcia w opiece.</p>
+            <div class="scenario-stats">
+              <div><strong>16,0%</strong><span>bierność z powodu rodziny</span></div>
+              <div><strong>2 403 zł</strong><span>świadczenie aktywizacyjne</span></div>
+              <div><strong>892 zł</strong><span>refundacja opieki nad dzieckiem</span></div>
+            </div>
+          </div>
+          <div>
+            <p class="scenario-label mono">Plan</p>
+            <ol class="scenario-steps">
+              <li>Zdefiniuj realny wymiar czasu: pełny etat, 3/4, pół etatu, praca zdalna.</li>
+              <li>Zaktualizuj CV o przerwę — krótko i rzeczowo, bez tłumaczenia się.</li>
+              <li>Zapytaj pracodawcę o świadczenie aktywizacyjne 2 403 zł.</li>
+              <li>Sprawdź refundację kosztów opieki nad dzieckiem — do 892 zł.</li>
+              <li>Rozważ szkolenie lub kurs w BUR, jeśli przerwa była długa.</li>
+              <li>Zacznij od jednego projektu lub zlecenia, aby odświeżyć rytm pracy.</li>
+            </ol>
+            <div class="scenario-links">
+              <a href="#wsparcie">Świadczenie aktywizacyjne</a>
+              <a href="#poradnik">CV po przerwie</a>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <article class="scenario-panel" id="sc-ozn" role="tabpanel" aria-labelledby="tab-ozn" hidden>
+        <div class="scenario-cols">
+          <div>
+            <p class="scenario-label mono">Twoja sytuacja</p>
+            <h3>Masz orzeczenie o niepełnosprawności i szukasz pracy</h3>
+            <p>Osoby z niepełnosprawnością stanowiły 6,3% zarejestrowanych bezrobotnych — 56,7 tys. osób. Pracodawca zatrudniający taką osobę może otrzymać do 2 760 zł miesięcznie do wynagrodzenia, a ty — wsparcie w szkoleniach, stażach i dostosowaniu stanowiska.</p>
+            <div class="scenario-stats">
+              <div><strong>56,7 tys.</strong><span>zarejestrowani z orzeczeniem</span></div>
+              <div><strong>2 760 zł</strong><span>dofinansowanie miesięczne</span></div>
+              <div><strong>4 140 zł</strong><span>przy schorzeniu specjalnym</span></div>
+            </div>
+          </div>
+          <div>
+            <p class="scenario-label mono">Plan</p>
+            <ol class="scenario-steps">
+              <li>Zarejestruj się w PUP i poinformuj o orzeczeniu — otwiera to dodatkowe formy wsparcia.</li>
+              <li>Sprawdź programy PFRON: „Aktywny samorząd”, „Czas na aktywność”, „Stabilne zatrudnienie”.</li>
+              <li>Zapytaj o staż, szkolenie i dofinansowanie stanowiska pracy.</li>
+              <li>Rozważ zatrudnienie wspomagane, jeśli potrzebujesz opiekuna w pracy.</li>
+              <li>W CV opisz dostosowania, których potrzebujesz — jasno i bez wstydu.</li>
+              <li>Korzystaj z doradztwa PFRON i organizacji pozarządowych.</li>
+            </ol>
+            <div class="scenario-links">
+              <a href="https://www.pfron.gov.pl/osoby-niepelnosprawne/aktywizacja-zawodowa/" target="_blank" rel="noopener">PFRON — aktywizacja</a>
+              <a href="https://sow.pfron.org.pl" target="_blank" rel="noopener">System Obsługi Wsparcia</a>
+            </div>
+          </div>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- 07 METODOLOGIA -->
+  <section class="section" id="metodologia" aria-labelledby="metodologiaTitle">
+    <header class="section-head">
+      <span class="section-num mono">07</span>
+      <div>
+        <p class="section-kicker">Przejrzystość</p>
+        <h2 id="metodologiaTitle">Skąd pochodzą dane</h2>
+        <p class="section-lead">Strona korzysta wyłącznie z publikacji instytucji publicznych i raportów finansowanych ze środków publicznych. Poniżej definicje, daty odniesienia i pełna lista źródeł. Jeśli danej nie ma — jest to napisane wprost.</p>
+      </div>
+    </header>
+
+    <div class="method-grid">
+      <article>
+        <h3>Definicje</h3>
+        <dl class="defs">
+          <dt>Stopa bezrobocia rejestrowanego</dt>
+          <dd>Stosunek liczby bezrobotnych zarejestrowanych w powiatowych urzędach pracy do liczby osób aktywnych zawodowo (pracujących i bezrobotnych) w danym obszarze.</dd>
+          <dt>Stopa bezrobocia BAEL</dt>
+          <dd>Odsetek bezrobotnych według Badania Aktywności Ekonomicznej Ludności, zgodny z definicją Eurostatu. Osoba bezrobotna musi być bez pracy, aktywnie jej szukać i być gotowa do podjęcia pracy.</dd>
+          <dt>Zawód deficytowy</dt>
+          <dd>Zawód, w którym w najbliższym roku zapotrzebowanie pracodawców przewyższa podaż kandydatów. Barometr zawodów to prognoza jakościowa, nie liczba wakatów.</dd>
+          <dt>Mediana wynagrodzeń</dt>
+          <dd>Wartość, powyżej i poniżej której zarabia połowa zatrudnionych. Lepsza od średniej do opisu typowego wynagrodzenia, bo nie jest zawyżana przez skrajnie wysokie pensje.</dd>
+        </dl>
+      </article>
+
+      <article>
+        <h3>Ograniczenia</h3>
+        <ul class="bullets">
+          <li>Dane o bezrobociu dotyczą października 2026 r.; BAEL — III kwartału 2026 r. Nie są to dane z dnia publikacji strony.</li>
+          <li>GUS zapowiedział rewizję miesięcznej stopy bezrobocia za grudzień 2025 r. i styczeń–listopad 2026 r. na styczeń 2027 r. Po rewizji wartości mogą się zmienić.</li>
+          <li>Barometr zawodów nie podaje liczby wolnych miejsc pracy. Liczba powiatów z deficytem jest miarą zasięgu, nie wielkości popytu.</li>
+          <li>Strona nie uwzględnia ofert z komercyjnych portali pracy — tylko oferty zgłaszane do urzędów pracy.</li>
+          <li>Kwoty wsparcia mogą się różnić w zależności od powiatu, regulaminu i dostępności środków. Nie stanowią porady prawnej ani gwarancji otrzymania wsparcia.</li>
+          <li>Dane demograficzne łączą różne lata odniesienia (2025, 30.06.2026, prognoza 2023–2060); przy każdej liczbie podano rok.</li>
+        </ul>
+      </article>
+    </div>
+
+    <div class="sources">
+      <div class="sources-head">
+        <h3>Źródła</h3>
+        <span class="mono">dostęp: 8 grudnia 2026</span>
+      </div>
+      <ol class="source-list">
+        <li><a href="https://ssgk.stat.gov.pl/Rynek_pracy.html" target="_blank" rel="noopener">GUS — Sytuacja społeczno-gospodarcza kraju. Rynek pracy, 25.11.2026</a><span>bezrobocie rejestrowane, województwa, oferty, struktura bezrobotnych</span></li>
+        <li><a href="https://ssgk.stat.gov.pl/Rynek_pracy_BAEL.html" target="_blank" rel="noopener">GUS — Badanie Aktywności Ekonomicznej Ludności, III kw. 2026</a><span>stopa BAEL, zatrudnienie, wiek, wykształcenie</span></li>
+        <li><a href="https://stat.gov.pl/obszary-tematyczne/rynek-pracy/bezrobocie-rejestrowane/stopa-bezrobocia-rejestrowanego-w-latach-1990-2026,4,1.html" target="_blank" rel="noopener">GUS — Stopa bezrobocia rejestrowanego w latach 1990–2026</a><span>szereg historyczny</span></li>
+        <li><a href="https://stat.gov.pl/obszary-tematyczne/rynek-pracy/bezrobocie-rejestrowane/liczba-bezrobotnych-zarejestrowanych-w-latach-1990-2026,6,1.html" target="_blank" rel="noopener">GUS — Liczba bezrobotnych zarejestrowanych w latach 1990–2026</a><span>szereg miesięczny</span></li>
+        <li><a href="https://ssgk.stat.gov.pl/Wynagrodzenia_i_swiadczenia_spoleczne.html" target="_blank" rel="noopener">GUS — Wynagrodzenia i świadczenia społeczne, 25.11.2026</a><span>przeciętne wynagrodzenie</span></li>
+        <li><a href="https://plwliczbach.stat.gov.pl/" target="_blank" rel="noopener">GUS — Polska w liczbach 2026</a><span>ludność, mediana wieku, grupy wieku</span></li>
+        <li><a href="https://stat.gov.pl/obszary-tematyczne/ludnosc/prognoza-ludnosci/prognoza-ludnosci-na-lata-2023-2060,11,1.html" target="_blank" rel="noopener">GUS — Prognoza ludności na lata 2023–2060</a><span>prognoza demograficzna</span></li>
+        <li><a href="https://publikacje.new.stat.gov.pl/file/227521/download?token=VSiZYte0" target="_blank" rel="noopener">GUS — Rozkład wynagrodzeń w gospodarce narodowej</a><span>mediana wynagrodzeń</span></li>
+        <li><a href="https://psz.praca.gov.pl/pl/rynek-pracy/stawki-kwoty-wskazniki" target="_blank" rel="noopener">MRPiPS — Stawki, kwoty, wskaźniki od 1.09.2026</a><span>zasiłki, stypendia, dotacje, refundacje</span></li>
+        <li><a href="https://www.gov.pl/web/rodzina/minimalne-wynagrodzenie-za-prace" target="_blank" rel="noopener">MRPiPS — Minimalne wynagrodzenie za pracę</a><span>4 806 zł i 31,40 zł/h od 1.01.2026</span></li>
+        <li><a href="https://psz.praca.gov.pl/documents/d/wojewodzki-urzad-pracy-w-opolu/polska-raport-2026" target="_blank" rel="noopener">Barometr zawodów 2026 — raport krajowy</a><span>zawody deficytowe i nadwyżkowe</span></li>
+        <li><a href="https://wupkielce.praca.gov.pl/documents/d/wojewodzki-urzad-pracy-w-kielcach/barometr_zawodow_prognoza_na_2026_-xi_edycja_badania-pdf" target="_blank" rel="noopener">WUP Kielce — Barometr zawodów 2026, świętokrzyskie</a><span>dane regionalne</span></li>
+        <li><a href="https://psz.praca.gov.pl/pl/dla-pracodawcow-i-przedsiebiorcow/podnoszenie-kompetencji-i-kwalifikacji-pracownikow-i-kandydatow-do-pracy/krajowy-fundusz-szkoleniowy" target="_blank" rel="noopener">MRPiPS — Krajowy Fundusz Szkoleniowy</a><span>zasady i priorytety 2026</span></li>
+        <li><a href="https://www.pfron.gov.pl/pracodawcy/dofinansowanie-wynagrodzen/" target="_blank" rel="noopener">PFRON — Dofinansowanie wynagrodzeń</a><span>kwoty dla pracodawców</span></li>
+        <li><a href="https://www.pfron.gov.pl/osoby-niepelnosprawne/aktywizacja-zawodowa/" target="_blank" rel="noopener">PFRON — Aktywizacja zawodowa</a><span>programy dla osób z niepełnosprawnością</span></li>
+        <li><a href="https://ohp.pl/rozwoj-zawodowy" target="_blank" rel="noopener">OHP — Rozwój zawodowy</a><span>wsparcie młodzieży 14–30 lat</span></li>
+        <li><a href="https://psz.praca.gov.pl/web/wojewodzki-urzad-pracy-w-kielcach/baza-uslug-rozwojowych/dla-osob-indywidualnych" target="_blank" rel="noopener">WUP Kielce — Baza Usług Rozwojowych</a><span>„Buduj swój rozwój”</span></li>
+        <li><a href="https://kielce.praca.gov.pl/rynek-pracy-pelen-szans-" target="_blank" rel="noopener">PUP Kielce — „Twoja nowa droga”</a><span>projekt regionalny 2026–2027</span></li>
+        <li><a href="https://eures.europa.eu/index_pl" target="_blank" rel="noopener">EURES — Europejskie Służby Zatrudnienia</a><span>praca w UE</span></li>
+        <li><a href="https://funduszeeuropejskie.gov.pl/" target="_blank" rel="noopener">Fundusze Europejskie — portal informacyjny</a><span>programy krajowe i regionalne</span></li>
+      </ol>
+    </div>
+
+    <div class="author-card">
+      <div class="author-avatar" aria-hidden="true">DK</div>
+      <div>
+        <p class="mono">Autor</p>
+        <h3>Damian Kita</h3>
+        <p>Analiza danych, projekt i wykonanie strony. Interesuję się rynkiem pracy, demografią i tym, jak zamieniać publiczne dane w decyzje, które da się podjąć.</p>
+        <a href="https://linktr.ee/kitadamian" target="_blank" rel="noopener">linktr.ee/kitadamian ↗</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="footer-grid">
+    <div>
+      <p class="footer-brand">Rynek pracy / PL</p>
+      <p class="footer-desc">Niezależny raport analityczno-edukacyjny. Dane publiczne, opracowanie własne. Strona nie jest oficjalnym serwisem administracji publicznej.</p>
+    </div>
+    <div>
+      <p class="mono">Nawigacja</p>
+      <a href="#rynek">Rynek pracy</a>
+      <a href="#ludzie">Demografia</a>
+      <a href="#zawody">Zawody</a>
+      <a href="#wsparcie">Wsparcie</a>
+    </div>
+    <div>
+      <p class="mono">Informacje</p>
+      <a href="#poradnik">Poradnik</a>
+      <a href="#scenariusze">Scenariusze</a>
+      <a href="#metodologia">Metodologia i źródła</a>
+      <a href="https://linktr.ee/kitadamian" target="_blank" rel="noopener">Autor</a>
+    </div>
+    <div>
+      <p class="mono">Stan danych</p>
+      <p class="footer-small">Bezrobocie: X 2026<br>BAEL: III kw. 2026<br>Wsparcie: od 1.09.2026<br>Dostęp: 8.12.2026</p>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>© 2026 Damian Kita</span>
+    <span>Materiał informacyjny. Nie stanowi porady prawnej ani gwarancji uzyskania wsparcia.</span>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.7/dist/chart.umd.min.js"></script>
+<script src="js/data.js"></script>
+<script src="js/charts.js"></script>
+<script src="js/app.js"></script>
+<script data-pplx-inline-edit>
+(function () {
+  if (window === window.top) return;
+
+  const allowedParentOrigins = ["https://www.perplexity.ai","https://perplexity.ai","https://testing.perplexity.ai","https://staging.perplexity.ai","https://*.preview.i.perplexity.ai","http://perplexity.localhost","http://localhost:1420","http://127.0.0.1:1420","http://localhost:3000","http://127.0.0.1:3000","http://localhost:5173","http://127.0.0.1:5173"];
+  const MAX_FONT_BYTES = 500 * 1024;
+  const MAX_TOTAL_FONT_BYTES = 2 * 1024 * 1024;
+  const DEFAULT_LINE_HEIGHT = 16;
+  let scrollForwarding = false;
+  let scrollRaf = 0;
+  let trustedTopOrigin = null;
+
+  // Allow entries like "https://*.preview.i.perplexity.ai" — the wildcard
+  // matches a single DNS label (no dots), so "https://*.foo" cannot stretch
+  // across multiple labels.
+  function matchesAllowedOrigin(origin) {
+    if (!origin) return false;
+    for (const entry of allowedParentOrigins) {
+      if (!entry.includes("*")) {
+        if (entry === origin) return true;
+        continue;
+      }
+      const pattern = new RegExp(
+        "^" +
+          entry.replace(/[.+?^${}()|[\]\\]/g, "\\$&").replace(/\*/g, "[^.]+") +
+          "$",
+      );
+      if (pattern.test(origin)) return true;
+    }
+    return false;
+  }
+
+  // Trust decision: when the sender is same-origin-visible (event.origin is a
+  // real origin like https://www.perplexity.ai) we trust event.origin directly.
+  // When event.origin is "null" (opaque broker srcdoc), we fall back to the
+  // broker's stamped `parentOrigin` to identify the top window. The fallback
+  // is claim-only — we rely on the browser's native `targetOrigin` enforcement
+  // on the response path (see postToTrustedTop) to ensure replies can't be
+  // delivered to anyone but the actual top window of that claimed origin.
+  function getTrustedParentOrigin(event) {
+    const forwardedParentOrigin =
+      typeof event.data.parentOrigin === "string" ? event.data.parentOrigin : null;
+    const parentOrigin = event.origin === "null" ? forwardedParentOrigin : event.origin;
+    return matchesAllowedOrigin(parentOrigin) ? parentOrigin : null;
+  }
+
+  // All responses go to window.top with targetOrigin = the allowlisted origin.
+  // An attacker that iframes us inside their own null-origin broker can claim
+  // any parentOrigin they like, but the browser will drop the reply whenever
+  // the real top's origin doesn't match — so the screenshot never leaves.
+  function postToTrustedTop(message) {
+    if (!trustedTopOrigin) return;
+    try {
+      window.top.postMessage(message, trustedTopOrigin);
+    } catch (_error) {}
+  }
+
+  const PICK_CAPABILITIES = ["pick"];
+  const PICK_CHAIN_LENGTH = 4;
+  const PICK_MAX_TEXT_CHARS = 120;
+  const PICK_MAX_HTML_CHARS = 300;
+
+  function truncate(value, maxChars) {
+    return value.length > maxChars ? value.slice(0, maxChars - 1) + "…" : value;
+  }
+
+  function isPickableElement(element) {
+    return (
+      element instanceof Element &&
+      element !== document.documentElement &&
+      element !== document.body
+    );
+  }
+
+  function resolvePickTarget(x, y) {
+    if (!Number.isFinite(x) || !Number.isFinite(y)) return null;
+    const element = document.elementFromPoint(x, y);
+    return isPickableElement(element) ? element.closest("svg") || element : null;
+  }
+
+  function pickLabel(element) {
+    if (element.id) return element.localName + "#" + element.id;
+    return [element.localName].concat(Array.from(element.classList).slice(0, 2)).join(".");
+  }
+
+  // Only attributes that help find the element in source. data-* values and URL
+  // query strings or fragments can carry tokens.
+  const PICK_ATTRIBUTES = new Set([
+    "id",
+    "class",
+    "name",
+    "type",
+    "role",
+    "alt",
+    "aria-label",
+    "href",
+    "src",
+  ]);
+
+  function pickAttributeValue(attribute) {
+    return attribute.name === "href" || attribute.name === "src"
+      ? attribute.value.split(/[?#]/)[0]
+      : attribute.value;
+  }
+
+  function describePickElement(element) {
+    const chain = [];
+    for (
+      let current = element;
+      isPickableElement(current) && chain.length < PICK_CHAIN_LENGTH;
+      current = current.parentElement
+    ) {
+      chain.unshift(current);
+    }
+    const attributes = Array.from(element.attributes)
+      .filter((attribute) => PICK_ATTRIBUTES.has(attribute.name))
+      .map((attribute) => ` ${attribute.name}="${pickAttributeValue(attribute).replace(/"/g, "&quot;")}"`)
+      .join("");
+    const text = (element.innerText || element.textContent || "").replace(/\s+/g, " ").trim();
+    return {
+      chain: chain.map(pickLabel),
+      html: truncate(`<${element.localName}${attributes}>`, PICK_MAX_HTML_CHARS),
+      text: text ? truncate(text, PICK_MAX_TEXT_CHARS) : undefined,
+    };
+  }
+
+  // Hover asks once per frame, and innerText on a large section forces layout,
+  // so only the rect is re-read while the pointer stays on the same element.
+  // Clicks ask for fresh details since the page may have changed the element.
+  let lastPick = null;
+
+  function describePickTarget(element, fresh) {
+    if (fresh || lastPick?.element !== element) {
+      lastPick = { element, details: describePickElement(element) };
+    }
+    const rect = element.getBoundingClientRect();
+    return {
+      rect: { x: rect.left, y: rect.top, width: rect.width, height: rect.height },
+      ...lastPick.details,
+    };
+  }
+
+  function inlineAll(original, clone) {
+    if (original.nodeType !== 1 || clone.nodeType !== 1) return;
+
+    try {
+      const computedStyle = getComputedStyle(original);
+      // cssText on a computed style is the serialized declaration in modern
+      // Chromium/Safari — a single read beats enumerating ~400 longhand
+      // properties. Firefox returns "" here, so we fall back on empty.
+      const serialized = computedStyle.cssText;
+      if (serialized) {
+        clone.style.cssText = serialized;
+      } else {
+        const parts = new Array(computedStyle.length);
+        for (let index = 0; index < computedStyle.length; index += 1) {
+          const property = computedStyle[index];
+          parts[index] = `${property}:${computedStyle.getPropertyValue(property)};`;
+        }
+        clone.style.cssText = parts.join("");
+      }
+    } catch (_error) {}
+
+    const originalChildren = original.children;
+    const clonedChildren = clone.children;
+    for (
+      let index = 0;
+      index < originalChildren.length && index < clonedChildren.length;
+      index += 1
+    ) {
+      inlineAll(originalChildren[index], clonedChildren[index]);
+    }
+  }
+
+  function extractFontUrl(srcValue) {
+    const matches = [
+      ...srcValue.matchAll(
+        /url\(["']?([^"')]+)["']?\)(?:\s*format\(["']?([^"')]+)["']?\))?/gi,
+      ),
+    ];
+    if (matches.length === 0) return null;
+    const woff2 = matches.find((m) => m[2] && m[2].toLowerCase().includes("woff2"));
+    if (woff2) return woff2[1];
+    const woff = matches.find((m) => m[2] && m[2].toLowerCase().includes("woff"));
+    if (woff) return woff[1];
+    return matches[0][1];
+  }
+
+  // Cache resolved font URL -> data URI across captures. Fonts on a page
+  // essentially never change, and a batch run emits multiple captures back to
+  // back — without this we'd refetch + re-base64 every time.
+  const fontDataUriCache = new Map();
+  const SRC_DECLARATION_RE = /src\s*:\s*[^;}]+/i;
+
+  async function fetchAsDataUri(url) {
+    if (fontDataUriCache.has(url)) return fontDataUriCache.get(url);
+    let dataUri = null;
+    try {
+      const response = await fetch(url, { mode: "cors", credentials: "omit" });
+      if (response.ok) {
+        const blob = await response.blob();
+        if (blob.size <= MAX_FONT_BYTES) {
+          dataUri = await new Promise((resolve) => {
+            const reader = new FileReader();
+            reader.onloadend = () =>
+              resolve(typeof reader.result === "string" ? reader.result : null);
+            reader.onerror = () => resolve(null);
+            reader.readAsDataURL(blob);
+          });
+        }
+      }
+    } catch (_error) {
+      dataUri = null;
+    }
+    fontDataUriCache.set(url, dataUri);
+    return dataUri;
+  }
+
+  function collectFontFaceRuleTexts() {
+    const rules = [];
+    for (const sheet of document.styleSheets) {
+      let cssRules;
+      try {
+        cssRules = sheet.cssRules;
+      } catch (_error) {
+        continue;
+      }
+      if (!cssRules) continue;
+      for (const rule of cssRules) {
+        const cssText = rule.cssText || "";
+        if (cssText.startsWith("@font-face")) rules.push(cssText);
+      }
+    }
+    return rules;
+  }
+
+  async function buildInlinedFontCss() {
+    const ruleTexts = collectFontFaceRuleTexts();
+    if (ruleTexts.length === 0) return null;
+
+    const resolved = ruleTexts.map((cssText) => {
+      if (!SRC_DECLARATION_RE.test(cssText)) return null;
+      const srcMatch = cssText.match(/src\s*:\s*([^;}]+)[;}]/i);
+      if (!srcMatch) return null;
+      const url = extractFontUrl(srcMatch[1]);
+      if (!url) return null;
+      try {
+        return { cssText, url: new URL(url, document.baseURI).href };
+      } catch (_error) {
+        return null;
+      }
+    });
+
+    const dataUris = await Promise.all(
+      resolved.map((entry) => (entry ? fetchAsDataUri(entry.url) : Promise.resolve(null))),
+    );
+
+    const inlined = [];
+    let totalBytes = 0;
+    for (let index = 0; index < resolved.length; index += 1) {
+      const entry = resolved[index];
+      const dataUri = dataUris[index];
+      if (!entry || !dataUri) continue;
+      const approxBytes = dataUri.length * 0.75;
+      if (totalBytes + approxBytes > MAX_TOTAL_FONT_BYTES) break;
+      totalBytes += approxBytes;
+      inlined.push(entry.cssText.replace(SRC_DECLARATION_RE, `src: url("${dataUri}")`));
+    }
+    return inlined.length > 0 ? inlined.join("\n") : null;
+  }
+
+  function stripExternal(clone) {
+    const images = clone.querySelectorAll("img");
+    for (let index = 0; index < images.length; index += 1) {
+      const src = images[index].getAttribute("src");
+      if (src && !src.startsWith("data:")) images[index].removeAttribute("src");
+    }
+
+    const elements = clone.querySelectorAll("*");
+    for (let index = 0; index < elements.length; index += 1) {
+      const style = elements[index].style.cssText;
+      if (style && style.includes("url(")) {
+        elements[index].style.cssText = style.replace(
+          /url\(["']?(?!data:)[^)"']*["']?\)/gi,
+          "none",
+        );
+      }
+    }
+  }
+
+  function emitScroll() {
+    scrollRaf = 0;
+    if (!scrollForwarding) return;
+    postToTrustedTop({
+      type: "INLINE_EDIT_SCROLL",
+      scrollX: window.scrollX,
+      scrollY: window.scrollY,
+      capabilities: PICK_CAPABILITIES,
+    });
+  }
+
+  window.addEventListener(
+    "scroll",
+    function () {
+      if (!scrollForwarding || scrollRaf) return;
+      scrollRaf = requestAnimationFrame(emitScroll);
+    },
+    { passive: true, capture: true },
+  );
+
+  async function handleCaptureRequest(event) {
+    const requestId = event.data.requestId;
+    const scrollX = window.scrollX;
+    const scrollY = window.scrollY;
+    const width = window.innerWidth;
+    const height = window.innerHeight;
+
+    function postResult(dataUrl) {
+      postToTrustedTop({
+        type: "INLINE_EDIT_SCREENSHOT_RESULT",
+        requestId,
+        dataUrl,
+        scrollX,
+        scrollY,
+      });
+    }
+
+    try {
+      // Wait for any pending web fonts to resolve so both inline metrics and
+      // the @font-face inlining below see the same loaded faces.
+      if (document.fonts && document.fonts.ready) {
+        try {
+          await document.fonts.ready;
+        } catch (_error) {}
+      }
+
+      const clone = document.documentElement.cloneNode(true);
+      inlineAll(document.documentElement, clone);
+
+      const removedNodes = clone.querySelectorAll("script,link[rel=\"stylesheet\"],style");
+      for (let index = 0; index < removedNodes.length; index += 1) {
+        removedNodes[index].remove();
+      }
+
+      stripExternal(clone);
+
+      // Re-embed web fonts as data-URI @font-face rules so the SVG rasterizer
+      // can resolve them — external font URLs aren't fetched during
+      // foreignObject rendering, which would otherwise force a fallback face
+      // and change text metrics.
+      const inlinedFontCss = await buildInlinedFontCss();
+      if (inlinedFontCss) {
+        const styleEl = document.createElement("style");
+        styleEl.textContent = inlinedFontCss;
+        const head = clone.querySelector("head");
+        if (head) head.appendChild(styleEl);
+        else clone.insertBefore(styleEl, clone.firstChild);
+      }
+
+      const html = new XMLSerializer().serializeToString(clone);
+      const svg =
+        `<svg xmlns="http://www.w3.org/2000/svg" width="${width}" height="${height}">` +
+        '<foreignObject width="100%" height="100%">' +
+        `<div xmlns="http://www.w3.org/1999/xhtml" style="width:${width}px;height:${height}px;overflow:hidden">` +
+        `<div style="position:relative;left:-${scrollX}px;top:-${scrollY}px">` +
+        html +
+        "</div></div></foreignObject></svg>";
+      const svgUrl = `data:image/svg+xml;charset=utf-8,${encodeURIComponent(svg)}`;
+      const image = new Image();
+      image.onload = function () {
+        const canvas = document.createElement("canvas");
+        canvas.width = width;
+        canvas.height = height;
+        canvas.getContext("2d").drawImage(image, 0, 0);
+        postResult(canvas.toDataURL("image/png"));
+      };
+      image.onerror = function () {
+        postResult(null);
+      };
+      image.src = svgUrl;
+    } catch (_error) {
+      postResult(null);
+    }
+  }
+
+  window.addEventListener("message", function (event) {
+    if (!event.data) return;
+    // Only accept messages from the direct parent frame. Blocks sibling /
+    // unrelated-window postMessage senders that could otherwise reach us.
+    if (event.source !== window.parent) return;
+
+    const trustedParentOrigin = getTrustedParentOrigin(event);
+    if (!trustedParentOrigin) return;
+    trustedTopOrigin = trustedParentOrigin;
+
+    if (event.data.type === "INLINE_EDIT_PICK") {
+      const element = resolvePickTarget(event.data.x, event.data.y);
+      postToTrustedTop({
+        type: "INLINE_EDIT_PICK_RESULT",
+        seq: event.data.seq,
+        target: element ? describePickTarget(element, event.data.fresh === true) : null,
+      });
+      return;
+    }
+
+    if (event.data.type === "INLINE_EDIT_SCROLL_START") {
+      scrollForwarding = true;
+      emitScroll();
+      return;
+    }
+
+    if (event.data.type === "INLINE_EDIT_SCROLL_STOP") {
+      scrollForwarding = false;
+      if (scrollRaf) cancelAnimationFrame(scrollRaf);
+      scrollRaf = 0;
+      return;
+    }
+
+    if (event.data.type === "INLINE_EDIT_SCROLL_BY") {
+      const { deltaX, deltaY, deltaMode } = event.data;
+      if (!scrollForwarding || !Number.isFinite(deltaX) || !Number.isFinite(deltaY)) return;
+      if (deltaMode !== 0 && deltaMode !== 1 && deltaMode !== 2) return;
+      const lineHeight =
+        parseFloat(getComputedStyle(document.documentElement).lineHeight) || DEFAULT_LINE_HEIGHT;
+      const scaleX = deltaMode === 1 ? lineHeight : deltaMode === 2 ? window.innerWidth : 1;
+      const scaleY = deltaMode === 1 ? lineHeight : deltaMode === 2 ? window.innerHeight : 1;
+      // The selection overlay receives the wheel event instead of this iframe.
+      // Instant scrolling preserves trackpad deltas even on smooth-scroll sites.
+      window.scrollBy({ left: deltaX * scaleX, top: deltaY * scaleY, behavior: "instant" });
+      emitScroll();
+      return;
+    }
+
+    if (event.data.type !== "INLINE_EDIT_CAPTURE_REQUEST") return;
+
+    handleCaptureRequest(event);
+  });
+})();
+
+
+</script></body>
+</html>
